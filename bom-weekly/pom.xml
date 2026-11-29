@@ -1272,7 +1272,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>junit-realtime-test-reporter</artifactId>
-        <version>195.v25b_5f237c6b_4</version>
+        <version>216.v5fcb_83271181</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
