@@ -1115,7 +1115,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>gitea</artifactId>
-        <version>286.v0740a_413c1eb_</version>
+        <version>291.vcf54f1934a_84</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
