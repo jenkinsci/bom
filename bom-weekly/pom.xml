@@ -807,7 +807,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>ant</artifactId>
-        <version>520.vd082ecfb_16a_9</version>
+        <version>536.vd42b_474b_74b_f</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1019,7 +1019,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>display-url-api</artifactId>
-        <version>2.217.va_6b_de84cc74b_</version>
+        <version>2.226.vff1391f4a_9c4</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1211,12 +1211,12 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>javadoc</artifactId>
-        <version>354.vee1a_660b_4990</version>
+        <version>412.vfb_3b_0b_829063</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>jdk-tool</artifactId>
-        <version>83.v417146707a_3d</version>
+        <version>105.v6cc391d48d4c</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1272,7 +1272,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>junit-realtime-test-reporter</artifactId>
-        <version>195.v25b_5f237c6b_4</version>
+        <version>216.v5fcb_83271181</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1312,7 +1312,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>mercurial</artifactId>
-        <version>1323.ve69d2a_db_8a_b_d</version>
+        <version>1337.vea_68390dca_5b_</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1528,7 +1528,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>secure-requester-whitelist</artifactId>
-        <version>72.v6cce468c5513</version>
+        <version>85.v624c40b_e34d0</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
