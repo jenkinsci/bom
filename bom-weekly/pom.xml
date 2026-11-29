@@ -1211,7 +1211,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>javadoc</artifactId>
-        <version>354.vee1a_660b_4990</version>
+        <version>412.vfb_3b_0b_829063</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
