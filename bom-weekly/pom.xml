@@ -1216,7 +1216,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>jdk-tool</artifactId>
-        <version>83.v417146707a_3d</version>
+        <version>105.v6cc391d48d4c</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
