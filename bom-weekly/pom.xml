@@ -474,7 +474,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>markdown-formatter</artifactId>
-        <version>357.v400640142b_28</version>
+        <version>358.v10fde711e8a_0</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
