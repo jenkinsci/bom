@@ -597,7 +597,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>theme-manager</artifactId>
-        <version>368.v587224fde1f6</version>
+        <version>369.v7cc1d6d0b_601</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
