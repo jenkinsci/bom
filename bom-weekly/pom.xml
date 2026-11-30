@@ -434,7 +434,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>jnr-posix-api</artifactId>
-        <version>3.2.8-230.v137a_18d87c13</version>
+        <version>3.2.9-234.vb_cc6781d9b_04</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
