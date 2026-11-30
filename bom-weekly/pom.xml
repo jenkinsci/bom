@@ -536,7 +536,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>oras-java-api</artifactId>
-        <version>0.9.4-237.v256758868421</version>
+        <version>0.9.5-239.v02f52d6d60fa_</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
