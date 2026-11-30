@@ -211,7 +211,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>coverage</artifactId>
-        <version>4.3640.v57241c4d1a_6a_</version>
+        <version>4.3648.v5e77ec1a_a_664</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -772,7 +772,7 @@
       <dependency>
         <groupId>org.6wind.jenkins</groupId>
         <artifactId>lockable-resources</artifactId>
-        <version>1611.vd91dca_329d61</version>
+        <version>1612.ve6a_40d240718</version>
       </dependency>
       <dependency>
         <groupId>org.csanchez.jenkins.plugins</groupId>
