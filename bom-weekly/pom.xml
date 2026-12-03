@@ -762,7 +762,7 @@
       <dependency>
         <groupId>jp.ikedam.jenkins.plugins</groupId>
         <artifactId>extensible-choice-parameter</artifactId>
-        <version>255.vfa_41f46828ef</version>
+        <version>265.vdd26b_27b_a_d52</version>
       </dependency>
       <dependency>
         <groupId>net.plavcak.jenkins</groupId>
