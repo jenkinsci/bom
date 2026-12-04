@@ -23,6 +23,11 @@
         <scope>import</scope>
       </dependency>
       <dependency>
+        <groupId>org.jenkins-ci.plugins</groupId>
+        <artifactId>skip-notifications-trait</artifactId>
+        <version>625.vb_f5e11e9b_158</version>
+      </dependency>
+      <dependency>
         <groupId>org.6wind.jenkins</groupId>
         <artifactId>lockable-resources</artifactId>
         <version>1579.vf54f8418ffb_2</version>
