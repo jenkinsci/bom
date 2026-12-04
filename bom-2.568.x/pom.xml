@@ -8,11 +8,14 @@
   </parent>
   <artifactId>bom-2.568.x</artifactId>
   <packaging>pom</packaging>
+  <properties>
+    <junit-plugin.version>1458.v38661c0638e2</junit-plugin.version>
+  </properties>
   <dependencyManagement>
     <dependencies>
       <dependency>
         <groupId>${project.groupId}</groupId>
-        <artifactId>bom-2.580.x</artifactId>
+        <artifactId>bom-2.592.x</artifactId>
         <version>${project.version}</version>
         <type>pom</type>
         <scope>import</scope>
@@ -41,6 +44,22 @@
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>matrix-project</artifactId>
         <version>917.v22eda_817646e</version>
+      </dependency>
+      <dependency>
+        <groupId>io.jenkins.plugins</groupId>
+        <artifactId>pipeline-graph-view</artifactId>
+        <version>1053.v9df19e6ceed2</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jenkins-ci.plugins</groupId>
+        <artifactId>junit</artifactId>
+        <version>${junit-plugin.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jenkins-ci.plugins</groupId>
+        <artifactId>junit</artifactId>
+        <version>${junit-plugin.version}</version>
+        <classifier>tests</classifier>
       </dependency>
     </dependencies>
   </dependencyManagement>
