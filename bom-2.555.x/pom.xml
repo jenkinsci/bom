@@ -23,9 +23,14 @@
         <scope>import</scope>
       </dependency>
       <dependency>
-        <groupId>io.jenkins.plugins</groupId>
-        <artifactId>gitlab-kubernetes-credentials</artifactId>
-        <version>538.v99cc6503c421</version>
+        <groupId>org.jenkins-ci.plugins</groupId>
+        <artifactId>hidden-parameter</artifactId>
+        <version>562.v8994966553fc</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jenkins-ci.plugins</groupId>
+        <artifactId>parameter-separator</artifactId>
+        <version>334.v1fc0e534c71d</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -33,9 +38,9 @@
         <version>625.vb_f5e11e9b_158</version>
       </dependency>
       <dependency>
-        <groupId>org.jenkins-ci.plugins</groupId>
-        <artifactId>hidden-parameter</artifactId>
-        <version>562.v8994966553fc</version>
+        <groupId>io.jenkins.plugins</groupId>
+        <artifactId>gitlab-kubernetes-credentials</artifactId>
+        <version>538.v99cc6503c421</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
