@@ -18,12 +18,5 @@ com.cloudbees.workflow.ui.view.WorkflowStageViewActionTest#testTimezoneRespected
 # TODO https://github.com/jenkinsci/build-failure-analyzer-plugin/pull/420
 com.sonyericsson.jenkins.plugins.bfa.BackwardsCompatibilityTest#testMatrix120
 
-#TODO https://github.com/jenkinsci/lockable-resources-plugin/pull/1117
-org.jenkins.plugins.lockableresources.LockStepHardKillTest#hardKillNewBuildClearsLock
-org.jenkins.plugins.lockableresources.LockStepTimeoutQueueTest#hardKillWhileWaitingForLockClearsQueueViaIsValid
-
 # TODO @Grab of http-builder fails to download transitive deps (commons-collections/commons-logging) in PCT
 org.jenkinsci.plugins.workflow.libs.LibraryMemoryTest#loaderReleasedWithGrab
-
-# TODO https://github.com/jenkinsci/saferestart-plugin/issues/85 (header overflow menu links are in a <template>, invisible to HtmlUnit on 2.591+)
-org.jenkins.ci.plugins.saferestart.RestartDrainActionTest#drainLinkResolvesFromSecondaryView
