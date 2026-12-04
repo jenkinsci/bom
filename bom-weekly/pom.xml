@@ -464,7 +464,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>locale</artifactId>
-        <version>641.v84f22d75fd8b_</version>
+        <version>655.v64b_c7da_95d92</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>

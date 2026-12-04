@@ -34,6 +34,11 @@
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
+        <artifactId>locale</artifactId>
+        <version>641.v84f22d75fd8b_</version>
+      </dependency>
+      <dependency>
+        <groupId>io.jenkins.plugins</groupId>
         <artifactId>extra-tool-installers</artifactId>
         <version>234.v67a_eca_496b_8b_</version>
       </dependency>
