@@ -60,7 +60,7 @@
       <dependency>
         <groupId>com.coravy.hudson.plugins.github</groupId>
         <artifactId>github</artifactId>
-        <version>1.47.0</version>
+        <version>1.48.0</version>
       </dependency>
       <dependency>
         <groupId>com.paul8620.jenkins.plugins</groupId>
@@ -444,7 +444,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>jquery3-api</artifactId>
-        <version>3.7.1-687.v68d468e40b_30</version>
+        <version>3.8.0-763.vde263c2767db_</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
