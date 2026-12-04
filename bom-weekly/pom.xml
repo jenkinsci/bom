@@ -216,7 +216,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>coverage-badges-extension</artifactId>
-        <version>234.v43c3ef3878b_c</version>
+        <version>249.v7c7cb_043fd75</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
