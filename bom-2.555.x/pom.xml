@@ -24,8 +24,8 @@
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
-        <artifactId>skip-notifications-trait</artifactId>
-        <version>625.vb_f5e11e9b_158</version>
+        <artifactId>hidden-parameter</artifactId>
+        <version>562.v8994966553fc</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -33,9 +33,24 @@
         <version>334.v1fc0e534c71d</version>
       </dependency>
       <dependency>
+        <groupId>org.jenkins-ci.plugins</groupId>
+        <artifactId>skip-notifications-trait</artifactId>
+        <version>625.vb_f5e11e9b_158</version>
+      </dependency>
+      <dependency>
+        <groupId>io.jenkins.plugins</groupId>
+        <artifactId>gitlab-kubernetes-credentials</artifactId>
+        <version>538.v99cc6503c421</version>
+      </dependency>
+      <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>coverage-badges-extension</artifactId>
         <version>234.v43c3ef3878b_c</version>
+      </dependency>
+      <dependency>
+        <groupId>io.jenkins.plugins</groupId>
+        <artifactId>locale</artifactId>
+        <version>641.v84f22d75fd8b_</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>

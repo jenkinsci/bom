@@ -358,7 +358,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>gitlab-kubernetes-credentials</artifactId>
-        <version>538.v99cc6503c421</version>
+        <version>595.v7d91348eef14</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -464,7 +464,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>locale</artifactId>
-        <version>641.v84f22d75fd8b_</version>
+        <version>655.v64b_c7da_95d92</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -1191,7 +1191,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>hidden-parameter</artifactId>
-        <version>562.v8994966553fc</version>
+        <version>563.v853db_b_738b_f4</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
