@@ -29,6 +29,11 @@
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
+        <artifactId>coverage-badges-extension</artifactId>
+        <version>234.v43c3ef3878b_c</version>
+      </dependency>
+      <dependency>
+        <groupId>io.jenkins.plugins</groupId>
         <artifactId>extra-tool-installers</artifactId>
         <version>234.v67a_eca_496b_8b_</version>
       </dependency>
