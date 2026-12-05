@@ -1397,7 +1397,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>pipeline-build-step</artifactId>
-        <version>605.v00486e8f4b_3e</version>
+        <version>609.v509153b_3e9ed</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
