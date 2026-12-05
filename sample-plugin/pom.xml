@@ -1716,6 +1716,14 @@
   <profiles>
     <!-- Use .1 of most recent active line, and .3 (or later) of previous lines: https://www.jenkins.io/doc/developer/plugin-development/choosing-jenkins-baseline/#choosing-a-version -->
     <profile>
+      <id>2.592.x</id>
+      <properties>
+        <bom>2.592.x</bom>
+        <!-- TODO: Update to 2.592.1 once it is released -->
+        <jenkins.version>2.592</jenkins.version>
+      </properties>
+    </profile>
+    <profile>
       <id>2.580.x</id>
       <properties>
         <bom>2.580.x</bom>
@@ -1727,13 +1735,6 @@
       <properties>
         <bom>2.568.x</bom>
         <jenkins.version>2.568.3</jenkins.version>
-      </properties>
-    </profile>
-    <profile>
-      <id>2.555.x</id>
-      <properties>
-        <bom>2.555.x</bom>
-        <jenkins.version>2.555.3</jenkins.version>
       </properties>
     </profile>
   </profiles>
