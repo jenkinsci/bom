@@ -231,7 +231,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>dark-theme</artifactId>
-        <version>719.v705d3d907c71</version>
+        <version>720.vb_5f22549e48a_</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
