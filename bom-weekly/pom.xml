@@ -211,12 +211,17 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>coverage</artifactId>
-        <version>4.3656.v4dcd9f3b_9d61</version>
+        <version>4.3658.v99c44c55d30c</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>coverage-badges-extension</artifactId>
         <version>249.v7c7cb_043fd75</version>
+      </dependency>
+      <dependency>
+        <groupId>io.jenkins.plugins</groupId>
+        <artifactId>coverage-model-api</artifactId>
+        <version>0.86.0-13.v16ea_05ef2429</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
