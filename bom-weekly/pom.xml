@@ -1044,7 +1044,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>durable-task</artifactId>
-        <version>686.v80ff80875b_82</version>
+        <version>691.v5cfa_3c3da_a_03</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
