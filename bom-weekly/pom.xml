@@ -220,6 +220,11 @@
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
+        <artifactId>coverage-model-api</artifactId>
+        <version>0.86.0-13.v16ea_05ef2429</version>
+      </dependency>
+      <dependency>
+        <groupId>io.jenkins.plugins</groupId>
         <artifactId>custom-folder-icon</artifactId>
         <version>2.969.v365a_90fb_5d3b_</version>
       </dependency>
