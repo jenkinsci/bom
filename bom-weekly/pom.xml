@@ -1332,7 +1332,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>naginator</artifactId>
-        <version>1.562.ve5f2cfb_04d45</version>
+        <version>1.568.v06f71cc12a_fd</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
