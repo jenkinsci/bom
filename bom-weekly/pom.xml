@@ -857,7 +857,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>badge</artifactId>
-        <version>3.615.vb_ed967ca_b_e93</version>
+        <version>3.621.vfc40d38538e9</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
