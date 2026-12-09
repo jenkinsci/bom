@@ -1725,7 +1725,7 @@
       <properties>
         <bom>2.592.x</bom>
         <!-- TODO: Update to 2.592.1 once it is released -->
-        <jenkins.version>2.592</jenkins.version>
+        <jenkins.version>2.592.1-rc38955.b_e2a_6a_94f077</jenkins.version>
       </properties>
     </profile>
     <profile>
