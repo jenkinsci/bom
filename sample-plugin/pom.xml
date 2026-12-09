@@ -14,7 +14,7 @@
   <properties>
     <changelist>999999-SNAPSHOT</changelist>
     <bom>weekly</bom>
-    <jenkins.version>2.593-rc38975.768fa_cdc6d46</jenkins.version>
+    <jenkins.version>2.595-rc39059.1d5651f2fb_eb_</jenkins.version>
     <spotless.check.skip>false</spotless.check.skip>
   </properties>
   <dependencyManagement>
@@ -198,6 +198,11 @@
     <dependency>
       <groupId>io.jenkins.plugins</groupId>
       <artifactId>coverage-badges-extension</artifactId>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>io.jenkins.plugins</groupId>
+      <artifactId>coverage-model-api</artifactId>
       <scope>test</scope>
     </dependency>
     <dependency>
@@ -1716,6 +1721,14 @@
   <profiles>
     <!-- Use .1 of most recent active line, and .3 (or later) of previous lines: https://www.jenkins.io/doc/developer/plugin-development/choosing-jenkins-baseline/#choosing-a-version -->
     <profile>
+      <id>2.592.x</id>
+      <properties>
+        <bom>2.592.x</bom>
+        <!-- TODO: Update to 2.592.1 once it is released -->
+        <jenkins.version>2.592</jenkins.version>
+      </properties>
+    </profile>
+    <profile>
       <id>2.580.x</id>
       <properties>
         <bom>2.580.x</bom>
@@ -1727,13 +1740,6 @@
       <properties>
         <bom>2.568.x</bom>
         <jenkins.version>2.568.3</jenkins.version>
-      </properties>
-    </profile>
-    <profile>
-      <id>2.555.x</id>
-      <properties>
-        <bom>2.555.x</bom>
-        <jenkins.version>2.555.3</jenkins.version>
       </properties>
     </profile>
   </profiles>
