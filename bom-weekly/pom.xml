@@ -536,7 +536,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>opentelemetry-api</artifactId>
-        <version>1.54.1.102.v276c93ee966d</version>
+        <version>1.54.1.104.vec5757c3b_6b_8</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
