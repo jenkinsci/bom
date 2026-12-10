@@ -12,7 +12,7 @@ org.jenkinsci.plugins.durabletask.BourneShellScriptTest
 # TODO tends to run out of memory
 org.jenkinsci.plugins.pipeline.modeldefinition.TriggersTest
 
-# TODO https://issues.jenkins.io/browse/JENKINS-71793
+# TODO https://github.com/jenkinsci/pipeline-stage-view-plugin/issues/673
 com.cloudbees.workflow.ui.view.WorkflowStageViewActionTest#testTimezoneRespectedInStageStartTime
 
 # TODO copyartifact hangs beginning 2026-10-17
