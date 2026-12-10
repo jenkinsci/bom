@@ -100,7 +100,7 @@
       <dependency>
         <groupId>io.jenkins.docker</groupId>
         <artifactId>docker-plugin</artifactId>
-        <version>1337.v3ca_fd1b_b_25ef</version>
+        <version>1342.vc8ff127c2759</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
