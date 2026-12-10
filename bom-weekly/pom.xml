@@ -842,7 +842,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>azure-credentials</artifactId>
-        <version>426.v5627e6a_4c7a_7</version>
+        <version>444.v97d1a_0335484</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
