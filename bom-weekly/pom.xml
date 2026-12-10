@@ -23,7 +23,7 @@
     <git-plugin.version>5.11.1</git-plugin.version>
     <junit-plugin.version>1468.v4c2819b_c82de</junit-plugin.version>
     <matrix-project-plugin.version>870.v9db_fcfc2f45b_</matrix-project-plugin.version>
-    <mcp-server.version>0.231.v79b_26fb_c8182</mcp-server.version>
+    <mcp-server.version>0.237.v3fb_f0eb_81a_94</mcp-server.version>
     <mina-sshd-api.version>2.20.1-199.v8ce76b_c93542</mina-sshd-api.version>
     <okhttp-api-plugin.version>5.5.0-242.v1482d48d3ea_3</okhttp-api-plugin.version>
     <pipeline-maven-plugin.version>1760.v9a_a_e6dcb_0444</pipeline-maven-plugin.version>
@@ -100,7 +100,7 @@
       <dependency>
         <groupId>io.jenkins.docker</groupId>
         <artifactId>docker-plugin</artifactId>
-        <version>1337.v3ca_fd1b_b_25ef</version>
+        <version>1342.vc8ff127c2759</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -1064,7 +1064,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>email-ext</artifactId>
-        <version>2038.2044.v80df5262e03a_</version>
+        <version>2094.v5302a_239e72c</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1161,7 +1161,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>gitlab-plugin</artifactId>
-        <version>1.2175.vf5310a_6ec862</version>
+        <version>1.2182.v9eda_64d0244d</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
