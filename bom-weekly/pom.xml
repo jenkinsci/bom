@@ -1064,7 +1064,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>email-ext</artifactId>
-        <version>2038.2044.v80df5262e03a_</version>
+        <version>2094.v5302a_239e72c</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
