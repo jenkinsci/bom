@@ -20,7 +20,7 @@
     <declarative-pipeline-migration-assistant-plugin.version>1.6.8</declarative-pipeline-migration-assistant-plugin.version>
     <forensics-api.version>4.1977.v0f55b_7ee93a_4</forensics-api.version>
     <github-api-plugin.version>1.330-492.v3941a_032db_2a_</github-api-plugin.version>
-    <git-plugin.version>5.11.0</git-plugin.version>
+    <git-plugin.version>5.11.1</git-plugin.version>
     <junit-plugin.version>1468.v4c2819b_c82de</junit-plugin.version>
     <matrix-project-plugin.version>870.v9db_fcfc2f45b_</matrix-project-plugin.version>
     <mcp-server.version>0.231.v79b_26fb_c8182</mcp-server.version>
@@ -358,7 +358,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>gitlab-branch-source</artifactId>
-        <version>750.v73c84b_04428f</version>
+        <version>751.v1c8069c57e13</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -536,12 +536,12 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>opentelemetry-api</artifactId>
-        <version>1.54.1.102.v276c93ee966d</version>
+        <version>1.54.1.104.vec5757c3b_6b_8</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>oras-java-api</artifactId>
-        <version>0.9.5-239.v02f52d6d60fa_</version>
+        <version>0.10.0-243.va_f81710818fb_</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -964,7 +964,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>config-file-provider</artifactId>
-        <version>1015.v4567853b_8df9</version>
+        <version>1016.v45ec4d9795b_c</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1064,7 +1064,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>email-ext</artifactId>
-        <version>2038.v7b_8817a_499d9</version>
+        <version>2038.2044.v80df5262e03a_</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1110,7 +1110,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>git-client</artifactId>
-        <version>6.7.1</version>
+        <version>6.7.2</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1136,7 +1136,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>github-branch-source</artifactId>
-        <version>1988.v87ea_66346560</version>
+        <version>1989.v8b_98b_d4859b_7</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1422,7 +1422,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>pipeline-input-step</artifactId>
-        <version>568.v0c9db_2652741</version>
+        <version>569.v0f8e151653c2</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
