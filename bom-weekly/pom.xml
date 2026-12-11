@@ -777,7 +777,7 @@
       <dependency>
         <groupId>org.6wind.jenkins</groupId>
         <artifactId>lockable-resources</artifactId>
-        <version>1615.vda_dd7556473b_</version>
+        <version>1622.v2a_8223e4f70e</version>
       </dependency>
       <dependency>
         <groupId>org.csanchez.jenkins.plugins</groupId>
