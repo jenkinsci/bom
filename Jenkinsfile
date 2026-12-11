@@ -1,7 +1,7 @@
 // Do not trigger build regularly on change requests as it costs a lot
 String cronTrigger = ''
 if(env.BRANCH_NAME == "master") {
-  cronTrigger = '59 23 * * 5'
+  cronTrigger = '59 9 * * 5'
 }
 
 env.MAVEN_NTP = true
