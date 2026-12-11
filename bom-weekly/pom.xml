@@ -221,7 +221,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>coverage-model-api</artifactId>
-        <version>0.86.0-13.v16ea_05ef2429</version>
+        <version>0.88.0-17.v8a_fa_c27e804c</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
