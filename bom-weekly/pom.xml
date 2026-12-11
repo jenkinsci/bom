@@ -21,7 +21,7 @@
     <forensics-api.version>4.1977.v0f55b_7ee93a_4</forensics-api.version>
     <github-api-plugin.version>1.330-492.v3941a_032db_2a_</github-api-plugin.version>
     <git-plugin.version>5.11.1</git-plugin.version>
-    <junit-plugin.version>1468.v4c2819b_c82de</junit-plugin.version>
+    <junit-plugin.version>1469.v02de3db_35324</junit-plugin.version>
     <matrix-project-plugin.version>870.v9db_fcfc2f45b_</matrix-project-plugin.version>
     <mcp-server.version>0.237.v3fb_f0eb_81a_94</mcp-server.version>
     <mina-sshd-api.version>2.20.1-199.v8ce76b_c93542</mina-sshd-api.version>
