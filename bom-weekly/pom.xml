@@ -1251,7 +1251,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>jsch</artifactId>
-        <version>0.2.16-95.v3eecb_55fa_b_78</version>
+        <version>2.28.3-111.v10294d67b_f72</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
