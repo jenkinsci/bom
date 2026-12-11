@@ -1927,7 +1927,7 @@
       <dependency>
         <groupId>org.jvnet.hudson.plugins</groupId>
         <artifactId>favorite</artifactId>
-        <version>2.275.v84e8229f6164</version>
+        <version>2.281.vb_6ff730d4fb_3</version>
       </dependency>
       <dependency>
         <groupId>org.jvnet.hudson.plugins</groupId>
