@@ -231,7 +231,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>customizable-header</artifactId>
-        <version>330.v8a_8d87511ea_1</version>
+        <version>375.vf605ee420c9f</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
