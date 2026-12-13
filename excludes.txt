@@ -12,8 +12,24 @@ org.jenkinsci.plugins.durabletask.BourneShellScriptTest
 # TODO tends to run out of memory
 org.jenkinsci.plugins.pipeline.modeldefinition.TriggersTest
 
-# TODO https://issues.jenkins.io/browse/JENKINS-71793
+# TODO https://github.com/jenkinsci/pipeline-stage-view-plugin/issues/673
 com.cloudbees.workflow.ui.view.WorkflowStageViewActionTest#testTimezoneRespectedInStageStartTime
 
-# TODO coverage plugin chart.json predates echarts-api zeroBasedYAxis (https://github.com/jenkinsci/echarts-api-plugin/issues/465)
-io.jenkins.plugins.coverage.metrics.charts.CoverageSeriesBuilderTest#shouldHaveTwoValuesForTwoBuilds
+# TODO copyartifact hangs beginning 2026-10-17
+# https://github.com/jenkinsci/bom/issues/7620
+hudson.plugins.copyartifact.TriggeredBuildSelectorTest
+hudson.plugins.copyartifact.monitor.LegacyJobConfigMigrationMonitorMigrationTest
+hudson.plugins.copyartifact.monitor.LegacyJobConfigMigrationMonitorTest
+hudson.plugins.copyartifact.monitor.LegacyMonitorDataTest
+org.jenkins_ci.plugins.copyartifact.InjectedTest
+
+# TODO https://github.com/jenkinsci/build-failure-analyzer-plugin/pull/420
+com.sonyericsson.jenkins.plugins.bfa.BackwardsCompatibilityTest#testMatrix120
+
+# TODO @Grab of http-builder fails to download transitive deps (commons-collections/commons-logging) in PCT
+org.jenkinsci.plugins.workflow.libs.LibraryMemoryTest#loaderReleasedWithGrab
+
+# TODO gitlab tests fail unexpectedly beginning 2026-12-12
+# May be fixed by https://github.com/jenkinsci/gitlab-plugin/pull/2092
+com.dabsquared.gitlabjenkins.trigger.handler.note.NoteHookTriggerHandlerImplTest
+com.dabsquared.gitlabjenkins.trigger.handler.push.PushHookTriggerHandlerImplTest

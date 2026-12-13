@@ -9,14 +9,14 @@ Details are described in [a week in the life of a BOM release manager](#a-week-i
 
 | Release Date | Lead                 |
 |--------------| -------------------- |
-| 2026-09-25   | Darin Pope           |
-| 2026-10-02   | Darin Pope           |
-| 2026-10-09   | Mark Waite           |
-| 2026-10-16   | Mark Waite           |
-| 2026-10-23   | Adrien Lecharpentier |
-| 2026-10-30   | Adrien Lecharpentier |
-| 2026-11-06   | Kris Stern           |
-| 2026-11-13   | Kris Stern           |
+| 2026-12-04   | Mark Waite           |
+| 2026-12-11   | Mark Waite           |
+| 2026-12-18   | Adrien Lecharpentier |
+| 2026-12-25   | Adrien Lecharpentier |
+| 2027-01-01   | Kris Stern           |
+| 2027-01-08   | Kris Stern           |
+| 2027-01-15   | Darin Pope           |
+| 2027-01-22   | Darin Pope           |
 
 ## Releasing the BOM
 
@@ -31,7 +31,7 @@ In one case where that happened, we were able to replay the Pipeline on the `mas
 The Pipeline replay was:
 
 ```
-publishChecks(name: 'pct-git-plugin-weekly')
+publishChecks(name: 'PCT / copyartifact-plugin:weekly')
 echo 'OK'
 ```
 
@@ -224,7 +224,7 @@ Sometimes a plugin update introduces a test failure but the test failure does no
 In that case, individual test failures can be ignored by adding entries to the `excludes.txt` file.
 The `excludes.txt` file format is described in the [Maven surefire plugin documentation](https://maven.apache.org/components/surefire/maven-surefire-plugin/test-mojo.html#excludesFile).
 
-If a test only fails on a specific line of the BOM, it can be listed in an exclusion file that is specific to the line, as in `bom-2.555.x/excludes.txt`.
+If a test only fails on a specific line of the BOM, it can be listed in an exclusion file that is specific to the line, as in `bom-2.568.x/excludes.txt`.
 If an exclusions file exists for a specific line of the plugin BOM it is merged with the general `excludes.txt` file.
 
 #### Manually created PRs
@@ -246,8 +246,6 @@ Alternatively, you can call them from wherever you want, just know that they are
 * run `./bom-release-issue-create.sh <yyyy-MM-dd>`
   * Example: `./bom-release-issue-create.sh 2024-10-14`
   * use the desired date of the release, not the date when you create the ticket
-* on the newly created issue, manually set `Type` to `Task`
-  * at the time of writing (2024-10-14), there is no `gh` option to set the Type
 * check the CRON expression to see if the pre-release build will be executed at a time suited for you
   * this can also be used to change when the release happened if you prefer the release to be made on Thursday
   * run `./bom-release-issue-complete-task.sh 1`

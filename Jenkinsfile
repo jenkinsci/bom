@@ -1,7 +1,7 @@
 // Do not trigger build regularly on change requests as it costs a lot
 String cronTrigger = ''
 if(env.BRANCH_NAME == "master") {
-  cronTrigger = '38 15 * * 5'
+  cronTrigger = '59 9 * * 5'
 }
 
 env.MAVEN_NTP = true
@@ -35,13 +35,11 @@ def mavenEnv(Map params = [:], Closure body) {
           withEnv([
             'JAVA_HOME=/opt/jdk-' + params['jdk'],
             'PATH+JDK=/opt/jdk-' + params['jdk'] + '/bin',
-            "MAVEN_ARGS=${env.MAVEN_ARGS != null ? MAVEN_ARGS : ''} -B ${env.MAVEN_NTP != null ? '-ntp' : ''} -Dmaven.repo.local=${WORKSPACE_TMP}/m2repo",
-            "MVN_LOCAL_REPO=${WORKSPACE_TMP}/m2repo",
+            "MAVEN_ARGS=${env.MAVEN_ARGS != null ? MAVEN_ARGS : ''} -B ${env.MAVEN_NTP != null ? '-ntp' : ''} -Dmaven.repo.local=${env.HOME}/.m2/repository",
+            "MVN_LOCAL_REPO=${env.HOME}/.m2/repository",
             "PROVISONING_START=${provisioningStart}",
             "CURRENT_ATTEMPT=${attempt}",
           ]) {
-            infra.loadMavenLocalCacheIfAny(env.MVN_LOCAL_REPO)
-
             body()
           }
         }
@@ -73,6 +71,8 @@ def results = [:]
 def commit
 def pctDuration
 def reportNamePrefix = 'bom-report_'
+def prepArchive
+def glob = 'pct.sh incrementals.sh consume-incrementals excludes.txt bom-*/excludes.txt target/pct.jar target/megawar-LINE_TO_ARCHIVE.war'
 
 mavenEnv(jdk: 21) {
   stage('prep') {
@@ -82,17 +82,40 @@ mavenEnv(jdk: 21) {
     if (!consumeIncrementals) {
       echo 'Forbidding use of incremental dependencies. If you need to consume incrementals, add the `consume-incrementals` label, or add a file named `consume-incrementals` to the repository root if you lack triage permission. Then keep this PR in draft until the dependencies have been switched to release versions.'
     }
-    withChecks(name: 'Tests', includeStage: true) {
-      withEnv(['SAMPLE_PLUGIN_OPTS=-Dset.changelist', "CONSUME_INCREMENTALS=${consumeIncrementals}"]) {
-        sh '''
-        mvn -v
-        bash prep.sh
-        '''
+    prepArchive = "prep-${commit}.tar.gz"
+    // Try to retrieve prep archive from a previous build on the same revision
+    try {
+      copyArtifacts(projectName: env.JOB_NAME, selector: lastWithArtifacts(), filter: prepArchive, fingerprintArtifacts: true)
+      sh('tar -xzvf ' + prepArchive)
+      sh 'mkdir -p "${MVN_LOCAL_REPO}/io/jenkins/tools/bom/" && cp -a mvn-local-repo-bom/. "${MVN_LOCAL_REPO}/io/jenkins/tools/bom/"'
+    } catch(e) {
+      withChecks(name: 'Tests', includeStage: true) {
+        withEnv(['SAMPLE_PLUGIN_OPTS=-Dset.changelist', "CONSUME_INCREMENTALS=${consumeIncrementals}"]) {
+          sh '''
+          mvn -v
+          bash prep.sh
+          '''
+        }
+        if (junit(testResults: '**/target/surefire-reports/TEST-*.xml,**/target/failsafe-reports/TEST-*.xml').failCount> 0) {
+          error 'Some test failures during prep.sh, not going to continue'
+        }
       }
-      if (junit(testResults: '**/target/surefire-reports/TEST-*.xml,**/target/failsafe-reports/TEST-*.xml').failCount> 0) {
-        error 'Some test failures during prep.sh, not going to continue'
-      }
+      // Find the last line from sample-plugin/pom.xml to avoid archiving all (heavy) megawars
+      def lastLine = readFile('sample-plugin/pom.xml').readLines().findAll {
+        it.contains('<bom>')
+      }.last().replaceAll(/.*<bom>|<\/bom>.*/, '')
+      // Keep only the first (weekly) and last megawars
+      def tarGlob = glob.replace('target/megawar-LINE_TO_ARCHIVE.war', "target/megawar-weekly.war target/megawar-${lastLine}.war")
+      // Copy prepared BOM POMs to a temporary folder then include them + plugins.txt and lines.txt in the archive
+      sh 'mkdir -p mvn-local-repo-bom && cp -a "${MVN_LOCAL_REPO}/io/jenkins/tools/bom/." mvn-local-repo-bom/'
+      tarGlob += ' mvn-local-repo-bom target/*.txt'
+      // Compress only existing files
+      sh('tar -czvf ' + prepArchive + ' $(find ' + tarGlob + ' -type f 2>/dev/null)')
+      // List missing files as sanity check (expected: consume-incrementals, bom-*/excludes.txt)
+      sh('find ' + tarGlob + ' -type f 1>/dev/null || true')
     }
+    stash name: prepArchive, includes: prepArchive
+    sh('rm -rfv mvn-local-repo-bom ' + prepArchive) // Incrementals preparation requires clean stage
     infra.prepareToPublishIncrementals()
 
     fullTestMarkerFile = fileExists 'full-test'
@@ -117,27 +140,57 @@ mavenEnv(jdk: 21) {
     echo "${pluginsByRepository.size()} repositories:\n${plugins.join('\n')}"
     echo "${lines.size()} lines: ${lines.join(' ')}"
 
-    def currentRepositories = pluginsByRepository.keySet().sort()
+    def candidates = pluginsByRepository.keySet().sort()
     // Balanced splits, each split using only one line
     lines.each { line ->
-      // Retrieve splits from last completed build's junit records from bom report stages
+      def passedInPreviousBuild = []
+      // Retrieve previous results if they exist
+      try {
+        def previousResultFile = "pct-results-${commit}-${consumeIncrementals}-${line}.txt"
+        copyArtifacts(projectName: env.JOB_NAME, selector: lastWithArtifacts(), filter: previousResultFile, fingerprintArtifacts: true)
+        readFile(previousResultFile).readLines().each { entry ->
+          def parsedEntry = [:]
+          entry.split('\t').each { keyValue ->
+            def keyValueParts = keyValue.split('=')
+            parsedEntry[keyValueParts[0]] = keyValueParts[1]
+          }
+          results[parsedEntry['combination']] = [
+            buildId: parsedEntry['buildId'].toInteger(),
+            attempt: parsedEntry['attempt'].toInteger(),
+            totalCount: parsedEntry['totalCount'].toInteger(),
+            failCount: parsedEntry['failCount'].toInteger(),
+            elapsed: parsedEntry['elapsed'].toDouble(),
+          ]
+        }
+        results.each { combination, result ->
+          if (result.totalCount> 0 && result.failCount == 0) {
+            passedInPreviousBuild << combination.split(':')[0]
+          }
+        }
+        echo "${results.size()} results retrieved from ${previousResultFile} of previous build for ${line} line, ${passedInPreviousBuild.size()} succeeded:"
+        echo passedInPreviousBuild.join('\n')
+        candidates = candidates - passedInPreviousBuild
+      } catch (e) {
+        echo "No reusable results found in previous build for ${line} line: ${e.message}"
+      }
+      // Retrieve splits from last completed build's junit records from bom report stages (from master on first build)
       def splitsFromJunitRecords = splitTests(parallelism: count(maxSplitsPerLine), testMode: testCase(), stage: "${reportNamePrefix}${line}")
       // As splitTests returns exclusion lists, we need to list first all its test cases (repositories)
-      def previousRepositories = [] as Set
+      def previouslyTested = [] as Set
       splitsFromJunitRecords.each { exclusions ->
         exclusions.each { repository ->
-          // Keep one of each exclusion list items that are in current repositories
-          if (!previousRepositories.contains(repository) && currentRepositories.contains(repository)) previousRepositories << repository
+          // Keep one of each exclusion list items that are in repositories to test
+          if (!previouslyTested.contains(repository) && candidates.contains(repository)) previouslyTested << repository
         }
       }
-      def balancedSplits = splitsFromJunitRecords.collect { exclusions ->
-        previousRepositories - exclusions
-      }
-      def newRepositories = currentRepositories - previousRepositories
-      echo "INFO: ${previousRepositories.size()} repositories returned by splitTests from junit records for '${line}' line"
+      def newRepositories = candidates - previouslyTested
+      echo "INFO: ${previouslyTested.size()} repositories returned by splitTests from junit records for '${line}' line"
       echo "INFO: ${newRepositories.size()} new repositor${newRepositories.size() <= 1 ? 'y' : 'ies' } not returned by splitTests for '${line}' line"
 
       // Generate current line's splits
+      def balancedSplits = splitsFromJunitRecords.collect { exclusions ->
+        previouslyTested - exclusions
+      }.findAll { it }
       balancedSplits.eachWithIndex { repositories, i ->
         splits["split-${(i + 1).toString().padLeft(2, '0')}:${line}"] = repositories
       }
@@ -158,7 +211,7 @@ mavenEnv(jdk: 21) {
   }
   stage('stash line(s)') {
     lines.each { line ->
-      stash name: line, includes: "pct.sh,incrementals.sh,consume-incrementals,excludes.txt,bom-*/excludes.txt,target/pct.jar,target/megawar-${line}.war"
+      stash name: line, includes: glob.replace(' ', ',').replace('LINE_TO_ARCHIVE', line)
     }
   }
 }
@@ -181,12 +234,14 @@ if (BRANCH_NAME == 'master' || fullTest || weeklyTest) {
           }
           repositories.eachWithIndex { repository, idx ->
             def combination = "${repository}:${line}"
-            // if the tests ran with success in a previous attempt, skip the combination (ex: in case of reclaimed spot agent)
-            def previousResult = results[combination] ?: [totalCount: 0, failCount: 0]
-            if (previousResult.totalCount> 0 && previousResult.failCount == 0) {
-              echo "${combination} has already ran ${previousResult.totalCount} test(s) with success in a previous attempt, skipping"
-            } else {
-              stage("${combination} (${idx + 1}/${repositories.size()})") {
+            def previously
+            stage("${combination} (${idx + 1}/${repositories.size()})") {
+              // if a result already exists for this combination, it means its tests ran with success
+              // in a previous attempt (for ex reclaimed spot agent): skip the combination
+              if (results[combination] && results[combination].totalCount> 0 && results[combination].failCount == 0) {
+                previously = "attempt #${results[combination].attempt}: ${results[combination].elapsed}s"
+                echo "Skipping, ${combination} has already ran ${results[combination].totalCount} test(s) with success in ${previously}"
+              } else {
                 withChecks(name: "PCT / ${combination}") {
                   withEnv([
                     "PLUGINS=${pluginsByRepository[repository]}",
@@ -217,13 +272,14 @@ if (BRANCH_NAME == 'master' || fullTest || weeklyTest) {
                         'split': split,
                         'readyIn': readyIn,
                         'attempt': env.CURRENT_ATTEMPT,
+                        'buildId': env.BUILD_ID.toInteger(),
                       ]
                     }
                   }
                 }
               }
-              echo "${combination}: ${results[combination]['totalCount']} tests executed in ${results[combination]['elapsed']}s"
             }
+            echo "${combination}: ${results[combination]['totalCount']} tests executed in ${previously ?: results[combination]['elapsed'] + 's'}"
           }
           def totalTime = (System.currentTimeMillis() - provisionStart) / 1000.0
           def runningTime = totalTime - readyIn
@@ -237,6 +293,7 @@ if (BRANCH_NAME == 'master' || fullTest || weeklyTest) {
   }
   node('maven-bom') {
     stage('reports') {
+      def testsFailure = false
       lines.each { line ->
         def testSuiteName = "${reportNamePrefix}${line}"
         // We need junit records in distinct stages later on for splitTests
@@ -261,11 +318,26 @@ if (BRANCH_NAME == 'master' || fullTest || weeklyTest) {
               ].collect { key, value -> "${key}=\"${value}\"" }.join(' ')
               testCases << '  <testcase ' + testCaseAttributes + '/>'
             }
+            if (result['totalCount'] > 0 && result['failCount'] > 0) {
+              testsFailure = true
+            }
           }
           def content = '<?xml version="1.0" encoding="UTF-8"?>\n<testsuite ' + testSuiteAttributes + '>\n' + testCases.sort().join('\n') + '\n</testsuite>\n'
           writeFile file: "${testSuiteName}.xml", text: content
           junit testResults: "${testSuiteName}.xml"
+
+          // For the results, in addition to the line we need the commit and if it's a build consuming incrementals or not as discriminant
+          def resultsArchive = "pct-results-${commit}-${consumeIncrementals}-${line}.txt"
+          def resultsArchiveContent = results.collect { combination, result ->
+            "buildId=${result['buildId']}\tattempt=${result['attempt']}\ttotalCount=${result['totalCount']}\tfailCount=${result['failCount']}\telapsed=${result['elapsed']}\tcombination=${combination}"
+          }.join('\n')
+          writeFile file: resultsArchive, text: resultsArchiveContent
+          archiveArtifacts artifacts: resultsArchive, fingerprint: true
         }
+      }
+      if (testsFailure) {
+        unstash prepArchive
+        archiveArtifacts artifacts: prepArchive, fingerprint: true
       }
     }
   }

@@ -4,7 +4,7 @@
   <parent>
     <groupId>org.jenkins-ci.plugins</groupId>
     <artifactId>plugin</artifactId>
-    <version>6.2236.v12dd4c483242</version>
+    <version>6.2250.va_d01d559a_209</version>
     <relativePath />
   </parent>
   <groupId>io.jenkins.tools.bom</groupId>
@@ -29,6 +29,10 @@
     </dependencies>
   </dependencyManagement>
   <dependencies>
+    <dependency>
+      <groupId>io.jenkins.plugins</groupId>
+      <artifactId>auth-commons</artifactId>
+    </dependency>
     <dependency>
       <groupId>io.jenkins.plugins</groupId>
       <artifactId>jakarta-xml-bind-api</artifactId>
@@ -194,6 +198,11 @@
     <dependency>
       <groupId>io.jenkins.plugins</groupId>
       <artifactId>coverage-badges-extension</artifactId>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>io.jenkins.plugins</groupId>
+      <artifactId>coverage-model-api</artifactId>
       <scope>test</scope>
     </dependency>
     <dependency>
@@ -685,17 +694,12 @@
     <dependency>
       <groupId>org.awaitility</groupId>
       <artifactId>awaitility</artifactId>
-      <version>4.3.0</version>
+      <version>4.4.0</version>
       <scope>test</scope>
     </dependency>
     <dependency>
       <groupId>org.csanchez.jenkins.plugins</groupId>
       <artifactId>kubernetes</artifactId>
-      <scope>test</scope>
-    </dependency>
-    <dependency>
-      <groupId>org.jenkins-ci.main</groupId>
-      <artifactId>maven-plugin</artifactId>
       <scope>test</scope>
     </dependency>
     <dependency>
@@ -858,11 +862,6 @@
     <dependency>
       <groupId>org.jenkins-ci.plugins</groupId>
       <artifactId>config-file-provider</artifactId>
-      <scope>test</scope>
-    </dependency>
-    <dependency>
-      <groupId>org.jenkins-ci.plugins</groupId>
-      <artifactId>copyartifact</artifactId>
       <scope>test</scope>
     </dependency>
     <dependency>
@@ -1722,25 +1721,25 @@
   <profiles>
     <!-- Use .1 of most recent active line, and .3 (or later) of previous lines: https://www.jenkins.io/doc/developer/plugin-development/choosing-jenkins-baseline/#choosing-a-version -->
     <profile>
+      <id>2.592.x</id>
+      <properties>
+        <bom>2.592.x</bom>
+        <!-- TODO: Update to 2.592.1 once it is released -->
+        <jenkins.version>2.592</jenkins.version>
+      </properties>
+    </profile>
+    <profile>
       <id>2.580.x</id>
       <properties>
         <bom>2.580.x</bom>
-        <!-- TODO: Update to 2.580.1 once it is released -->
-        <jenkins.version>2.580</jenkins.version>
+        <jenkins.version>2.580.3</jenkins.version>
       </properties>
     </profile>
     <profile>
       <id>2.568.x</id>
       <properties>
         <bom>2.568.x</bom>
-        <jenkins.version>2.568.1</jenkins.version>
-      </properties>
-    </profile>
-    <profile>
-      <id>2.555.x</id>
-      <properties>
-        <bom>2.555.x</bom>
-        <jenkins.version>2.555.3</jenkins.version>
+        <jenkins.version>2.568.3</jenkins.version>
       </properties>
     </profile>
   </profiles>
