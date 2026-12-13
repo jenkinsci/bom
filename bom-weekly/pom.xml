@@ -1502,7 +1502,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>saferestart</artifactId>
-        <version>131.v257b_a_e7d1116</version>
+        <version>132.v1f58f8585b_72</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
