@@ -36,4 +36,5 @@ com.dabsquared.gitlabjenkins.trigger.handler.note.NoteHookTriggerHandlerImplTest
 com.dabsquared.gitlabjenkins.trigger.handler.push.PushHookTriggerHandlerImplTest
 com.dabsquared.gitlabjenkins.webhook.build.MergeRequestBuildActionTest
 com.dabsquared.gitlabjenkins.webhook.status.BranchBuildPageRedirectActionTest
+com.dabsquared.gitlabjenkins.webhook.status.BuildStatusActionTest
 com.dabsquared.gitlabjenkins.webhook.status.CommitBuildPageRedirectActionTest
