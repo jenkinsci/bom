@@ -807,7 +807,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>ansicolor</artifactId>
-        <version>551.v9192ce2a_1534</version>
+        <version>555.ve3080cb_b_7789</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
