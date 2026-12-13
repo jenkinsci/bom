@@ -31,5 +31,9 @@ org.jenkinsci.plugins.workflow.libs.LibraryMemoryTest#loaderReleasedWithGrab
 
 # TODO gitlab tests fail unexpectedly beginning 2026-12-12
 # May be fixed by https://github.com/jenkinsci/gitlab-plugin/pull/2092
+com.dabsquared.gitlabjenkins.trigger.handler.merge.MergeRequestHookTriggerHandlerImplTest
 com.dabsquared.gitlabjenkins.trigger.handler.note.NoteHookTriggerHandlerImplTest
 com.dabsquared.gitlabjenkins.trigger.handler.push.PushHookTriggerHandlerImplTest
+com.dabsquared.gitlabjenkins.webhook.build.MergeRequestBuildActionTest
+com.dabsquared.gitlabjenkins.webhook.status.BranchBuildPageRedirectActionTest
+com.dabsquared.gitlabjenkins.webhook.status.CommitBuildPageRedirectActionTest
