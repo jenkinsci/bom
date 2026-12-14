@@ -348,7 +348,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>github-checks</artifactId>
-        <version>720.v0db_ec94b_9e9a_</version>
+        <version>722.v7a_d15b_1d0db_f</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
