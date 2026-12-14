@@ -262,7 +262,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>design-library</artifactId>
-        <version>506.ve98dddf00535</version>
+        <version>510.vb_e6ee985332b_</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
