@@ -551,7 +551,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>pipeline-graph-view</artifactId>
-        <version>1164.vceb_2f7c29b_83</version>
+        <version>1167.v661ec9e861f3</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
