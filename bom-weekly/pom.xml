@@ -454,7 +454,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>json-api</artifactId>
-        <version>20260814-226.v20f9685d642c</version>
+        <version>20261213-235.v45ea_a_9ef118b_</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
