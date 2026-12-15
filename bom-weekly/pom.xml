@@ -29,7 +29,7 @@
     <pipeline-maven-plugin.version>1760.v9a_a_e6dcb_0444</pipeline-maven-plugin.version>
     <pipeline-model-definition-plugin.version>2.2296.vdf475b_647b_d8</pipeline-model-definition-plugin.version>
     <pipeline-stage-view-plugin.version>2.41</pipeline-stage-view-plugin.version>
-    <plugin-util-api.version>7.1403.vd380b_c42e90c</plugin-util-api.version>
+    <plugin-util-api.version>7.1450.v332b_9d8a_c2df</plugin-util-api.version>
     <scm-api-plugin.version>732.v830c71a_cfed3</scm-api-plugin.version>
     <ssh-slaves-plugin.version>3.1097.v868116049892</ssh-slaves-plugin.version>
     <subversion-plugin.version>1351.v86fb_1d6b_e10e</subversion-plugin.version>
@@ -551,7 +551,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>pipeline-graph-view</artifactId>
-        <version>1167.v661ec9e861f3</version>
+        <version>1168.va_a_c88356d75e</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -782,7 +782,7 @@
       <dependency>
         <groupId>org.csanchez.jenkins.plugins</groupId>
         <artifactId>kubernetes</artifactId>
-        <version>4565.v6759d0070e3d</version>
+        <version>4568.v451eb_61b_83ea_</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.modules</groupId>
@@ -857,7 +857,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>badge</artifactId>
-        <version>3.624.vd331f3df8f97</version>
+        <version>3.625.va_619c2435896</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
