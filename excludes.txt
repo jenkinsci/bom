@@ -27,3 +27,21 @@ org.jenkinsci.plugins.workflow.libs.LibraryMemoryTest#loaderReleasedWithGrab
 
 # TODO badge plugin test fails in 2.595 due to UI dependency in the test
 com.jenkinsci.plugins.badge.dsl.UITest$Experimental
+
+# TODO https://github.com/jenkinsci/support-core-plugin/pull/1001
+com.cloudbees.jenkins.support.actions.SupportAbstractItemActionTest
+com.cloudbees.jenkins.support.actions.SupportComputerActionTest
+com.cloudbees.jenkins.support.actions.SupportRunActionTest
+
+# TODO https://github.com/jenkinsci/build-failure-analyzer-plugin/pull/422
+com.sonyericsson.jenkins.plugins.bfa.TransientCauseManagementHudsonTest
+com.sonyericsson.jenkins.plugins.bfa.sod.ScanOnDemandBaseActionTest
+
+# TODO https://github.com/jenkinsci/cloudbees-folder-plugin/pull/760
+com.cloudbees.hudson.plugins.folder.FolderTest#renameLinksShouldBeValid
+
+# TODO https://github.com/jenkinsci/favorite-plugin/pull/276
+hudson.plugins.favorite.FavoritesPluginTest
+
+# TODO https://github.com/jenkinsci/rebuild-plugin/pull/251
+com.sonyericsson.rebuild.RebuildValidatorTest
