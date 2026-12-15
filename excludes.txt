@@ -24,6 +24,3 @@ com.sonyericsson.jenkins.plugins.bfa.BackwardsCompatibilityTest#testMatrix120
 
 # TODO @Grab of http-builder fails to download transitive deps (commons-collections/commons-logging) in PCT
 org.jenkinsci.plugins.workflow.libs.LibraryMemoryTest#loaderReleasedWithGrab
-
-# TODO badge plugin test fails in 2.595 due to UI dependency in the test
-com.jenkinsci.plugins.badge.dsl.UITest$Experimental
