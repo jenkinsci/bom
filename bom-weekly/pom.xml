@@ -551,7 +551,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>pipeline-graph-view</artifactId>
-        <version>1168.va_a_c88356d75e</version>
+        <version>1169.v67b_1eb_0978c1</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -777,7 +777,7 @@
       <dependency>
         <groupId>org.6wind.jenkins</groupId>
         <artifactId>lockable-resources</artifactId>
-        <version>1631.v4b_d4a_c04d4a_0</version>
+        <version>1633.vfa_1a_23e30db_2</version>
       </dependency>
       <dependency>
         <groupId>org.csanchez.jenkins.plugins</groupId>
