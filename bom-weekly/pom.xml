@@ -125,7 +125,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>artifactory-artifact-manager</artifactId>
-        <version>333.v2d4063b_35b_8d</version>
+        <version>345.vf700de3ded9d</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
