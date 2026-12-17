@@ -1610,7 +1610,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>throttle-concurrents</artifactId>
-        <version>625.vc8b_e469e9a_b_c</version>
+        <version>635.va_a_9b_3ea_69412</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
