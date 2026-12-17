@@ -949,7 +949,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>cloudbees-jenkins-advisor</artifactId>
-        <version>412.v9d1e9d6a_f428</version>
+        <version>423.vc508eb_056f34</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
