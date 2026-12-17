@@ -37,7 +37,7 @@
     <workflow-cps-plugin.version>4407.v05c0cb_8fb_827</workflow-cps-plugin.version>
     <workflow-job-plugin.version>1624.ve973eb_34e031</workflow-job-plugin.version>
     <workflow-multibranch-plugin.version>842.v3a_b_59b_57b_e6e</workflow-multibranch-plugin.version>
-    <workflow-step-api-plugin.version>730.vdc9cb_b_1ea_43a_</workflow-step-api-plugin.version>
+    <workflow-step-api-plugin.version>741.v5263d8b_93a_2b_</workflow-step-api-plugin.version>
     <workflow-support-plugin.version>1035.v6a_23b_e298a_5d</workflow-support-plugin.version>
   </properties>
   <dependencyManagement>
