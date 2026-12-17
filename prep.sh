@@ -24,6 +24,7 @@ for LINE in $LINEZ; do
 		java \
 			-jar target/pct.jar \
 			list-plugins \
+      --include-plugins copyartifact \
 			--war "target/megawar-${LINE}.war" \
 			--output "target/plugins.txt"
 	fi
