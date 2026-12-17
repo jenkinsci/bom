@@ -14,7 +14,8 @@
   <properties>
     <changelist>999999-SNAPSHOT</changelist>
     <bom>weekly</bom>
-    <jenkins.version>2.595</jenkins.version>
+    <!-- https://github.com/jenkinsci/jenkins/pull/28150 -->
+    <jenkins.version>2.596-rc39146.ff13a_769d879</jenkins.version>
     <spotless.check.skip>false</spotless.check.skip>
   </properties>
   <dependencyManagement>
