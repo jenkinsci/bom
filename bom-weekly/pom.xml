@@ -21,9 +21,9 @@
     <forensics-api.version>4.2006.v7c04e878a_d1f</forensics-api.version>
     <github-api-plugin.version>1.330-492.v3941a_032db_2a_</github-api-plugin.version>
     <git-plugin.version>5.11.1</git-plugin.version>
-    <junit-plugin.version>1472.va_70079a_45f07</junit-plugin.version>
+    <junit-plugin.version>1473.v10fcb_ddb_b_f89</junit-plugin.version>
     <matrix-project-plugin.version>870.v9db_fcfc2f45b_</matrix-project-plugin.version>
-    <mcp-server.version>0.239.v76e7a_5993f38</mcp-server.version>
+    <mcp-server.version>0.245.v64e23a_245de3</mcp-server.version>
     <mina-sshd-api.version>2.20.1-199.v8ce76b_c93542</mina-sshd-api.version>
     <okhttp-api-plugin.version>5.5.0-242.v1482d48d3ea_3</okhttp-api-plugin.version>
     <pipeline-maven-plugin.version>1760.v9a_a_e6dcb_0444</pipeline-maven-plugin.version>
@@ -37,7 +37,7 @@
     <workflow-cps-plugin.version>4407.v05c0cb_8fb_827</workflow-cps-plugin.version>
     <workflow-job-plugin.version>1624.ve973eb_34e031</workflow-job-plugin.version>
     <workflow-multibranch-plugin.version>842.v3a_b_59b_57b_e6e</workflow-multibranch-plugin.version>
-    <workflow-step-api-plugin.version>730.vdc9cb_b_1ea_43a_</workflow-step-api-plugin.version>
+    <workflow-step-api-plugin.version>741.v5263d8b_93a_2b_</workflow-step-api-plugin.version>
     <workflow-support-plugin.version>1035.v6a_23b_e298a_5d</workflow-support-plugin.version>
   </properties>
   <dependencyManagement>
@@ -100,7 +100,7 @@
       <dependency>
         <groupId>io.jenkins.docker</groupId>
         <artifactId>docker-plugin</artifactId>
-        <version>1345.v406a_418193c4</version>
+        <version>1346.v641c1c0c8f31</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -125,7 +125,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>artifactory-artifact-manager</artifactId>
-        <version>333.v2d4063b_35b_8d</version>
+        <version>345.vf700de3ded9d</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -551,7 +551,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>pipeline-graph-view</artifactId>
-        <version>1169.v67b_1eb_0978c1</version>
+        <version>1172.vcc121ca_83944</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -807,7 +807,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>ansicolor</artifactId>
-        <version>555.ve3080cb_b_7789</version>
+        <version>559.v46cf58a_8fd1a_</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -949,7 +949,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>cloudbees-jenkins-advisor</artifactId>
-        <version>412.v9d1e9d6a_f428</version>
+        <version>423.vc508eb_056f34</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1054,7 +1054,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>ec2</artifactId>
-        <version>2068.vd80935072db_b_</version>
+        <version>2071.v09e1d178b_f3d</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1206,7 +1206,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>http_request</artifactId>
-        <version>1.659.v1b_9d9e942a_e6</version>
+        <version>1.683.va_f4d7a_98ed41</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1342,7 +1342,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>next-executions</artifactId>
-        <version>517.vc2c2ca_1b_c808</version>
+        <version>558.va_93efe421682</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1548,7 +1548,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>slack</artifactId>
-        <version>858.v07590e07ffa_e</version>
+        <version>861.v0d746f349ed6</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1610,12 +1610,12 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>throttle-concurrents</artifactId>
-        <version>625.vc8b_e469e9a_b_c</version>
+        <version>635.va_a_9b_3ea_69412</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>timestamper</artifactId>
-        <version>1.32</version>
+        <version>1042.v7996c05c9c96</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1816,7 +1816,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins.workflow</groupId>
         <artifactId>workflow-basic-steps</artifactId>
-        <version>1129.v60e3c7e6654d</version>
+        <version>1135.va_71e373564a_3</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins.workflow</groupId>
@@ -1927,7 +1927,7 @@
       <dependency>
         <groupId>org.jvnet.hudson.plugins</groupId>
         <artifactId>favorite</artifactId>
-        <version>2.281.vb_6ff730d4fb_3</version>
+        <version>2.289.v17a_e6f5e2b_b_5</version>
       </dependency>
       <dependency>
         <groupId>org.jvnet.hudson.plugins</groupId>
