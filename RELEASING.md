@@ -227,6 +227,10 @@ The `excludes.txt` file format is described in the [Maven surefire plugin docume
 If a test only fails on a specific line of the BOM, it can be listed in an exclusion file that is specific to the line, as in `bom-2.568.x/excludes.txt`.
 If an exclusions file exists for a specific line of the plugin BOM it is merged with the general `excludes.txt` file.
 
+Report the test failure upstream if it hasn't already been reported.
+Link to the upstream issue in the BOM pull request that adds the exclusion.
+Open a separate BOM issue to track removal of the exclusion once the fix is available, as in [#2705](https://github.com/jenkinsci/bom/issues/2705).
+
 #### Manually created PRs
 
 When there is a manually generated PR, there's probably a pretty good chance as the BOM release manager you won't have to do anything. The person opening the PR should open the PR as `draft`. As a BOM release manager, feel free to look at a `draft` PR, but don't spend much time on it.
