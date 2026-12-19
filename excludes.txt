@@ -40,5 +40,5 @@ com.cloudbees.hudson.plugins.folder.FolderTest#renameLinksShouldBeValid
 # TODO https://github.com/jenkinsci/favorite-plugin/pull/276
 hudson.plugins.favorite.FavoritesPluginTest
 
-# TODO https://github.com/jenkinsci/rebuild-plugin/pull/251
+# TODO https://github.com/jenkinsci/rebuild-plugin/pull/364
 com.sonyericsson.rebuild.RebuildValidatorTest
