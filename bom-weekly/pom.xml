@@ -267,7 +267,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>echarts-api</artifactId>
-        <version>6.1.0-1392.v4a_7d145e6d11</version>
+        <version>6.1.0-1396.v0cc8ccf1dfee</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
