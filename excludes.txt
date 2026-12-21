@@ -39,3 +39,21 @@ com.cloudbees.hudson.plugins.folder.FolderTest#renameLinksShouldBeValid
 
 # TODO https://github.com/jenkinsci/rebuild-plugin/pull/364
 com.sonyericsson.rebuild.RebuildValidatorTest
+
+# TODO https://github.com/jenkinsci/pipeline-graph-view-plugin/pull/1630
+io.jenkins.plugins.pipelinegraphview.PipelineGraphViewCancelTest
+io.jenkins.plugins.pipelinegraphview.PipelineGraphViewConfigureTest
+io.jenkins.plugins.pipelinegraphview.PipelineGraphViewLogOverflowTest
+io.jenkins.plugins.pipelinegraphview.PipelineGraphViewNestedTest
+io.jenkins.plugins.pipelinegraphview.PipelineGraphViewPauseTest
+io.jenkins.plugins.pipelinegraphview.PipelineGraphViewRebuildTest
+io.jenkins.plugins.pipelinegraphview.PipelineGraphViewScrollTest
+io.jenkins.plugins.pipelinegraphview.consoleview.PipelineConsoleViewBuildStepTest
+io.jenkins.plugins.pipelinegraphview.consoleview.PipelineConsoleViewInputTest
+
+# TODO https://github.com/jenkinsci/groovy-postbuild-plugin/pull/211
+org.jvnet.hudson.plugins.groovypostbuild.GroovyPostbuildRecorderTest#testAddHtmlBadge
+org.jvnet.hudson.plugins.groovypostbuild.GroovyPostbuildRecorderTest#testAddShortText
+
+# TODO https://github.com/jenkinsci/role-strategy-plugin/pull/825
+org.jenkinsci.plugins.rolestrategy.Security2182Test#testEscapeHatch
