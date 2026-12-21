@@ -918,7 +918,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>claim</artifactId>
-        <version>634.v08a_854950898</version>
+        <version>648.v4c33db_319874</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
