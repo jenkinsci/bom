@@ -1039,7 +1039,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>docker-workflow</artifactId>
-        <version>653.v2f2c08eff0ec</version>
+        <version>711.v9a_769b_0e1007</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
