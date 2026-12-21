@@ -602,7 +602,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>theme-manager</artifactId>
-        <version>369.v7cc1d6d0b_601</version>
+        <version>371.v8495c7d6a_944</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
