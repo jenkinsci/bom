@@ -21,6 +21,10 @@ com.sonyericsson.jenkins.plugins.bfa.BackwardsCompatibilityTest#testMatrix120
 # TODO @Grab of http-builder fails to download transitive deps (commons-collections/commons-logging) in PCT
 org.jenkinsci.plugins.workflow.libs.LibraryMemoryTest#loaderReleasedWithGrab
 
+# TODO https://github.com/jenkinsci/bom/issues/8023#issuecomment-7890164439
+# TODO https://github.com/jenkinsci/bom/issues/8075
+hudson.plugins.ws_cleanup.CleanupTest#reportCleanupCommandFailure
+
 # TODO https://github.com/jenkinsci/support-core-plugin/pull/1001
 com.cloudbees.jenkins.support.actions.SupportAbstractItemActionTest
 com.cloudbees.jenkins.support.actions.SupportComputerActionTest
@@ -32,9 +36,6 @@ com.sonyericsson.jenkins.plugins.bfa.sod.ScanOnDemandBaseActionTest
 
 # TODO https://github.com/jenkinsci/cloudbees-folder-plugin/pull/760
 com.cloudbees.hudson.plugins.folder.FolderTest#renameLinksShouldBeValid
-
-# TODO https://github.com/jenkinsci/favorite-plugin/pull/276
-hudson.plugins.favorite.FavoritesPluginTest
 
 # TODO https://github.com/jenkinsci/rebuild-plugin/pull/364
 com.sonyericsson.rebuild.RebuildValidatorTest
