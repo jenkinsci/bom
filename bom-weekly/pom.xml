@@ -1206,7 +1206,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>http_request</artifactId>
-        <version>1.704.v93d1488670d3</version>
+        <version>1.709.vefa_1b_db_d81a_e</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
