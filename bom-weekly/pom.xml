@@ -16,7 +16,7 @@
     <checks-api.version>441.v54e82638ca_71</checks-api.version>
     <cloudbees-folder-plugin.version>6.1107.v31f8955765c8</cloudbees-folder-plugin.version>
     <configuration-as-code-plugin.version>2160.v83dd55ee0c65</configuration-as-code-plugin.version>
-    <data-tables-api.version>2.3.8-1673.vf661a_d2c895c</data-tables-api.version>
+    <data-tables-api.version>2.3.8-1684.v7368a_707ffd9</data-tables-api.version>
     <declarative-pipeline-migration-assistant-plugin.version>1.6.8</declarative-pipeline-migration-assistant-plugin.version>
     <forensics-api.version>4.2006.v7c04e878a_d1f</forensics-api.version>
     <github-api-plugin.version>1.330-492.v3941a_032db_2a_</github-api-plugin.version>
