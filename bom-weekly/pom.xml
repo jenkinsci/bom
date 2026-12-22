@@ -29,7 +29,7 @@
     <pipeline-maven-plugin.version>1760.v9a_a_e6dcb_0444</pipeline-maven-plugin.version>
     <pipeline-model-definition-plugin.version>2.2296.vdf475b_647b_d8</pipeline-model-definition-plugin.version>
     <pipeline-stage-view-plugin.version>2.41</pipeline-stage-view-plugin.version>
-    <plugin-util-api.version>7.1450.v332b_9d8a_c2df</plugin-util-api.version>
+    <plugin-util-api.version>7.1456.v5eea_17588b_b_4</plugin-util-api.version>
     <scm-api-plugin.version>732.v830c71a_cfed3</scm-api-plugin.version>
     <ssh-slaves-plugin.version>3.1097.v868116049892</ssh-slaves-plugin.version>
     <subversion-plugin.version>1351.v86fb_1d6b_e10e</subversion-plugin.version>
