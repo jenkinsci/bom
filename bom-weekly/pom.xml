@@ -1487,7 +1487,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>role-strategy</artifactId>
-        <version>949.vf859fa_0023cc</version>
+        <version>950.vd82b_802f9df0</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
