@@ -40,3 +40,5 @@ com.cloudbees.hudson.plugins.folder.FolderTest#renameLinksShouldBeValid
 # TODO https://github.com/jenkinsci/rebuild-plugin/pull/364
 com.sonyericsson.rebuild.RebuildValidatorTest
 
+# TODO https://github.com/jenkinsci/matrix-auth-plugin/pull/355
+org.jenkinsci.plugins.matrixauth.Security2180Test.testEscapeHatch
