@@ -9,14 +9,14 @@ Details are described in [a week in the life of a BOM release manager](#a-week-i
 
 | Release Date | Lead                 |
 |--------------| -------------------- |
-| 2026-12-18   | Adrien Lecharpentier |
-| 2026-12-25   | Adrien Lecharpentier |
-| 2027-01-01   | Kris Stern           |
-| 2027-01-08   | Kris Stern           |
-| 2027-01-15   | Darin Pope           |
-| 2027-01-22   | Darin Pope           |
-| 2027-01-29   | Mark Waite           |
-| 2022-02-05   | Mark Waite           |
+| 2026-01-08   | Adrien Lecharpentier |
+| 2027-01-15   | Kris Stern           |
+| 2027-01-22   | Kris Stern           |
+| 2027-01-29   | Darin Pope           |
+| 2027-02-05   | Darin Pope           |
+| 2027-02-12   | Mark Waite           |
+| 2022-02-19   | Mark Waite           |
+| 2027-02-26   | Adrien Lecharpentier |
 
 ## Releasing the BOM
 
