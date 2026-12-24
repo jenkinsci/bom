@@ -16,7 +16,7 @@ Details are described in [a week in the life of a BOM release manager](#a-week-i
 | 2027-02-05   | Darin Pope           |
 | 2027-02-12   | Mark Waite           |
 | 2022-02-19   | Mark Waite           |
-| 2026-02-26   | Adrien Lecharpentier |
+| 2027-02-26   | Adrien Lecharpentier |
 
 ## Releasing the BOM
 
