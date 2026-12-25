@@ -577,7 +577,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>prism-api</artifactId>
-        <version>1.30.0-875.v96405a_f15375</version>
+        <version>1.30.0-881.v4b_4e37b_95122</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
