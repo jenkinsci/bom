@@ -36,6 +36,11 @@
         <version>${workflow-cps-plugin.version}</version>
         <classifier>tests</classifier>
       </dependency>
+      <dependency>
+        <groupId>com.sonyericsson.jenkins.plugins.bfa</groupId>
+        <artifactId>build-failure-analyzer</artifactId>
+        <version>3.908.vb_edfd8e723a_4</version>
+      </dependency>
     </dependencies>
   </dependencyManagement>
 </project>
