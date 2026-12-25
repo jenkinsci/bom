@@ -1452,7 +1452,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>pipeline-utility-steps</artifactId>
-        <version>3.810.va_7672d206740</version>
+        <version>3.816.va_79220a_c9111</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
