@@ -211,7 +211,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>coverage</artifactId>
-        <version>4.3701.v96c5455737b_6</version>
+        <version>4.3704.vb_2ed40a_34875</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
