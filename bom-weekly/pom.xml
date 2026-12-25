@@ -15,18 +15,18 @@
     <branch-api-plugin.version>2.1303.v9f3b_95dc329d</branch-api-plugin.version>
     <checks-api.version>441.v54e82638ca_71</checks-api.version>
     <cloudbees-folder-plugin.version>6.1107.v31f8955765c8</cloudbees-folder-plugin.version>
-    <configuration-as-code-plugin.version>2160.v83dd55ee0c65</configuration-as-code-plugin.version>
+    <configuration-as-code-plugin.version>2165.vcf993974c8eb_</configuration-as-code-plugin.version>
     <data-tables-api.version>2.3.8-1684.v7368a_707ffd9</data-tables-api.version>
     <declarative-pipeline-migration-assistant-plugin.version>1.6.8</declarative-pipeline-migration-assistant-plugin.version>
     <forensics-api.version>4.2013.va_a_5b_6b_e97169</forensics-api.version>
     <github-api-plugin.version>1.330-492.v3941a_032db_2a_</github-api-plugin.version>
     <git-plugin.version>5.11.1</git-plugin.version>
-    <junit-plugin.version>1478.v3a_3f697e0391</junit-plugin.version>
+    <junit-plugin.version>1479.v02a_6b_e637255</junit-plugin.version>
     <matrix-project-plugin.version>870.v9db_fcfc2f45b_</matrix-project-plugin.version>
     <mcp-server.version>0.245.v64e23a_245de3</mcp-server.version>
     <mina-sshd-api.version>2.20.1-199.v8ce76b_c93542</mina-sshd-api.version>
     <okhttp-api-plugin.version>5.5.0-242.v1482d48d3ea_3</okhttp-api-plugin.version>
-    <pipeline-maven-plugin.version>1760.v9a_a_e6dcb_0444</pipeline-maven-plugin.version>
+    <pipeline-maven-plugin.version>1835.v2433f03c9e20</pipeline-maven-plugin.version>
     <pipeline-model-definition-plugin.version>2.2296.vdf475b_647b_d8</pipeline-model-definition-plugin.version>
     <pipeline-stage-view-plugin.version>2.41</pipeline-stage-view-plugin.version>
     <plugin-util-api.version>7.1456.v5eea_17588b_b_4</plugin-util-api.version>
@@ -551,7 +551,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>pipeline-graph-view</artifactId>
-        <version>1173.v22ce0ee9938e</version>
+        <version>1176.v7f04b_3a_11877</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -577,7 +577,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>prism-api</artifactId>
-        <version>1.30.0-875.v96405a_f15375</version>
+        <version>1.30.0-881.v4b_4e37b_95122</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -842,7 +842,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>azure-credentials</artifactId>
-        <version>444.v97d1a_0335484</version>
+        <version>446.vdb_103a_6e593c</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -852,7 +852,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>azure-vm-agents</artifactId>
-        <version>1130.va_b_0a_26b_88e90</version>
+        <version>1170.v822ee14e9a_1e</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1019,7 +1019,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>description-setter</artifactId>
-        <version>264.v1957f215dcd5</version>
+        <version>294.v0e6490a_a_9b_3e</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1069,7 +1069,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>embeddable-build-status</artifactId>
-        <version>666.vcb_0de9eb_43d8</version>
+        <version>672.vd90b_f6575832</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1452,7 +1452,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>pipeline-utility-steps</artifactId>
-        <version>3.810.va_7672d206740</version>
+        <version>3.816.va_79220a_c9111</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1492,7 +1492,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>run-condition</artifactId>
-        <version>276.v97298f3a_cd51</version>
+        <version>310.vfdc67f893ec3</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
