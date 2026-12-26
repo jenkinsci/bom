@@ -1069,7 +1069,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>embeddable-build-status</artifactId>
-        <version>672.vd90b_f6575832</version>
+        <version>674.v0a_e3a_5f41757</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
