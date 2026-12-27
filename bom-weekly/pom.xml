@@ -338,7 +338,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>git-forensics</artifactId>
-        <version>4.2635.v76a_a_12a_f6ffd</version>
+        <version>4.2640.vf89660808c49</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -607,7 +607,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>warnings-ng</artifactId>
-        <version>13.10568.vb_4d2c8696891</version>
+        <version>13.10580.vd557e17a_0493</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -847,7 +847,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>azure-keyvault</artifactId>
-        <version>387.v60c4ce7a_54e8</version>
+        <version>388.va_3ff9f07d417</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
