@@ -22,6 +22,12 @@ if ! [[ $PLUGINS =~ lockable-resources || $PLUGINS =~ pipeline-maven ]]; then
 	PCT_D_ARGS+='-DforkCount=.75C '
 fi
 
+# TODO https://github.com/jenkinsci/jenkins-test-harness/pull/1214 (HtmlUnit 5.10.0), with core from https://github.com/jenkinsci/jenkins/pull/28295
+JTH_VERSION=2601.v10844ec40cc9
+if [[ $LINE == weekly ]]; then
+	PCT_D_ARGS+="-Djenkins-test-harness.version=${JTH_VERSION} "
+fi
+
 EXCLUDES_FILE="$(pwd)/excludes.txt"
 if [ -f "$(pwd)/bom-${LINE}/excludes.txt" ]; then
 	# Create a temporary excludes file, remove it when the shell exits
