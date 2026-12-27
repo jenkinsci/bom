@@ -4,12 +4,12 @@ For people working on the BOM itself, not just consuming it.
 
 ## Updating a plugin
 
-You can try just incrementing plugin versions in `bom/pom.xml`.
+You can increment plugin versions in `bom/pom.xml`.
 If CI passes, great!
 Renovate will try doing this as well.
 
 In cases where two or more plugins must be updated as a unit as noted in
-[JENKINS-49651](https://github.com/jenkinsci/jenkins/issues/22601),
+[jenkins#22601](https://github.com/jenkinsci/jenkins/issues/22601),
 file a PR changing the versions of both.
 
 ## When to add a new plugin
