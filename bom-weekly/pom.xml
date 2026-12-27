@@ -18,7 +18,7 @@
     <configuration-as-code-plugin.version>2165.vcf993974c8eb_</configuration-as-code-plugin.version>
     <data-tables-api.version>2.3.8-1684.v7368a_707ffd9</data-tables-api.version>
     <declarative-pipeline-migration-assistant-plugin.version>1.6.8</declarative-pipeline-migration-assistant-plugin.version>
-    <forensics-api.version>4.2013.va_a_5b_6b_e97169</forensics-api.version>
+    <forensics-api.version>4.2022.v6f0e417fe193</forensics-api.version>
     <github-api-plugin.version>1.330-492.v3941a_032db_2a_</github-api-plugin.version>
     <git-plugin.version>5.11.1</git-plugin.version>
     <junit-plugin.version>1479.v02a_6b_e637255</junit-plugin.version>
