@@ -847,7 +847,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>azure-keyvault</artifactId>
-        <version>387.v60c4ce7a_54e8</version>
+        <version>388.va_3ff9f07d417</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
