@@ -338,7 +338,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>git-forensics</artifactId>
-        <version>4.2649.v972d8457d4a_e</version>
+        <version>4.2663.v0b_866cb_91d70</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
