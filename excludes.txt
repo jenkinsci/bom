@@ -42,3 +42,6 @@ com.sonyericsson.rebuild.RebuildValidatorTest
 
 # TODO https://github.com/jenkinsci/matrix-auth-plugin/pull/355
 org.jenkinsci.plugins.matrixauth.Security2180Test.testEscapeHatch
+
+# TODO https://github.com/jenkinsci/bom/issues/8170
+io.jenkins.plugins.artifactory_artifacts.ArtifactoryArtifactReferenceUiRealJenkinsTest
