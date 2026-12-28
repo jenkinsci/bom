@@ -358,7 +358,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>gitlab-branch-source</artifactId>
-        <version>751.v1c8069c57e13</version>
+        <version>760.vf93fce1021f4</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
