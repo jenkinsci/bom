@@ -21,7 +21,7 @@
     <forensics-api.version>4.2022.v6f0e417fe193</forensics-api.version>
     <github-api-plugin.version>1.330-492.v3941a_032db_2a_</github-api-plugin.version>
     <git-plugin.version>5.11.1</git-plugin.version>
-    <junit-plugin.version>1481.ve00b_f8b_438b_9</junit-plugin.version>
+    <junit-plugin.version>1482.vc2ec2cc6808e</junit-plugin.version>
     <matrix-project-plugin.version>870.v9db_fcfc2f45b_</matrix-project-plugin.version>
     <mcp-server.version>0.245.v64e23a_245de3</mcp-server.version>
     <mina-sshd-api.version>2.20.1-199.v8ce76b_c93542</mina-sshd-api.version>
@@ -110,7 +110,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>analysis-model-api</artifactId>
-        <version>14.22.0-1066.vb_4c7092d0579</version>
+        <version>14.23.0-1073.v0491a_fee6f27</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -221,7 +221,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>coverage-model-api</artifactId>
-        <version>0.91.0-23.v1534b_c6c3fa_b_</version>
+        <version>0.92.0-26.v0592022f878c</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -262,7 +262,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>design-library</artifactId>
-        <version>510.vb_e6ee985332b_</version>
+        <version>523.v0fc800c008a_3</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -338,7 +338,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>git-forensics</artifactId>
-        <version>4.2640.vf89660808c49</version>
+        <version>4.2649.v972d8457d4a_e</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -358,7 +358,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>gitlab-branch-source</artifactId>
-        <version>751.v1c8069c57e13</version>
+        <version>760.vf93fce1021f4</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -883,7 +883,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>build-monitor-plugin</artifactId>
-        <version>1187.v0727d7c1d2ee</version>
+        <version>1196.vfe4e56eeb_a_76</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
