@@ -607,7 +607,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>warnings-ng</artifactId>
-        <version>13.10580.vd557e17a_0493</version>
+        <version>13.10604.vb_4e9a_90a_defe</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
