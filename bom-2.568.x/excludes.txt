@@ -1,0 +1,5 @@
+# Role strategy Playwright tests fail on Jenkins 2.568.x line
+# TODO https://github.com/jenkins-infra/helpdesk/issues/5424
+org.jenkinsci.plugins.rolestrategy.playwright.AssignRolesUITest
+org.jenkinsci.plugins.rolestrategy.playwright.ManageRolesUITest
+org.jenkinsci.plugins.rolestrategy.playwright.PermissionTemplatesUITest

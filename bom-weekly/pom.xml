@@ -15,29 +15,29 @@
     <branch-api-plugin.version>2.1303.v9f3b_95dc329d</branch-api-plugin.version>
     <checks-api.version>441.v54e82638ca_71</checks-api.version>
     <cloudbees-folder-plugin.version>6.1107.v31f8955765c8</cloudbees-folder-plugin.version>
-    <configuration-as-code-plugin.version>2160.v83dd55ee0c65</configuration-as-code-plugin.version>
-    <data-tables-api.version>2.3.8-1673.vf661a_d2c895c</data-tables-api.version>
+    <configuration-as-code-plugin.version>2166.v72b_0b_61a_8482</configuration-as-code-plugin.version>
+    <data-tables-api.version>2.3.8-1684.v7368a_707ffd9</data-tables-api.version>
     <declarative-pipeline-migration-assistant-plugin.version>1.6.8</declarative-pipeline-migration-assistant-plugin.version>
-    <forensics-api.version>4.2006.v7c04e878a_d1f</forensics-api.version>
+    <forensics-api.version>4.2022.v6f0e417fe193</forensics-api.version>
     <github-api-plugin.version>1.330-492.v3941a_032db_2a_</github-api-plugin.version>
     <git-plugin.version>5.11.1</git-plugin.version>
-    <junit-plugin.version>1470.vb_e13f1b_1a_9d7</junit-plugin.version>
+    <junit-plugin.version>1485.v33973a_03b_b_36</junit-plugin.version>
     <matrix-project-plugin.version>870.v9db_fcfc2f45b_</matrix-project-plugin.version>
-    <mcp-server.version>0.237.v3fb_f0eb_81a_94</mcp-server.version>
+    <mcp-server.version>0.245.v64e23a_245de3</mcp-server.version>
     <mina-sshd-api.version>2.20.1-199.v8ce76b_c93542</mina-sshd-api.version>
     <okhttp-api-plugin.version>5.5.0-242.v1482d48d3ea_3</okhttp-api-plugin.version>
-    <pipeline-maven-plugin.version>1760.v9a_a_e6dcb_0444</pipeline-maven-plugin.version>
-    <pipeline-model-definition-plugin.version>2.2293.v6e7193cec599</pipeline-model-definition-plugin.version>
+    <pipeline-maven-plugin.version>1835.v2433f03c9e20</pipeline-maven-plugin.version>
+    <pipeline-model-definition-plugin.version>2.2296.vdf475b_647b_d8</pipeline-model-definition-plugin.version>
     <pipeline-stage-view-plugin.version>2.41</pipeline-stage-view-plugin.version>
-    <plugin-util-api.version>7.1403.vd380b_c42e90c</plugin-util-api.version>
+    <plugin-util-api.version>7.1467.vf007d014d2d2</plugin-util-api.version>
     <scm-api-plugin.version>732.v830c71a_cfed3</scm-api-plugin.version>
     <ssh-slaves-plugin.version>3.1097.v868116049892</ssh-slaves-plugin.version>
     <subversion-plugin.version>1351.v86fb_1d6b_e10e</subversion-plugin.version>
     <workflow-api-plugin.version>1429.v7a_1b_efb_a_f7c5</workflow-api-plugin.version>
-    <workflow-cps-plugin.version>4403.4405.va_b_cdb_b_d0b_89f</workflow-cps-plugin.version>
-    <workflow-job-plugin.version>1624.ve973eb_34e031</workflow-job-plugin.version>
+    <workflow-cps-plugin.version>4415.v86e7d5cc93d0</workflow-cps-plugin.version>
+    <workflow-job-plugin.version>1626.v2e72c026901f</workflow-job-plugin.version>
     <workflow-multibranch-plugin.version>842.v3a_b_59b_57b_e6e</workflow-multibranch-plugin.version>
-    <workflow-step-api-plugin.version>730.vdc9cb_b_1ea_43a_</workflow-step-api-plugin.version>
+    <workflow-step-api-plugin.version>741.v5263d8b_93a_2b_</workflow-step-api-plugin.version>
     <workflow-support-plugin.version>1035.v6a_23b_e298a_5d</workflow-support-plugin.version>
   </properties>
   <dependencyManagement>
@@ -75,7 +75,7 @@
       <dependency>
         <groupId>com.sonyericsson.jenkins.plugins.bfa</groupId>
         <artifactId>build-failure-analyzer</artifactId>
-        <version>3.889.vda_d3b_30435fc</version>
+        <version>3.920.vfd77e1ec5269</version>
       </dependency>
       <dependency>
         <groupId>com.synopsys.arc.jenkinsci.plugins</groupId>
@@ -100,7 +100,7 @@
       <dependency>
         <groupId>io.jenkins.docker</groupId>
         <artifactId>docker-plugin</artifactId>
-        <version>1345.v406a_418193c4</version>
+        <version>1346.v641c1c0c8f31</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -110,7 +110,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>analysis-model-api</artifactId>
-        <version>14.22.0-1066.vb_4c7092d0579</version>
+        <version>14.23.0-1073.v0491a_fee6f27</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -125,7 +125,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>artifactory-artifact-manager</artifactId>
-        <version>333.v2d4063b_35b_8d</version>
+        <version>345.vf700de3ded9d</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -155,7 +155,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>bootstrap5-api</artifactId>
-        <version>5.3.9-1156.va_4c7fef67c56</version>
+        <version>5.3.9-1186.v532617620c70</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -191,7 +191,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>commons-compress-api</artifactId>
-        <version>1.28.0-100.v784338f94806</version>
+        <version>1.28.0-102.v104d2c701f9a_</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -211,7 +211,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>coverage</artifactId>
-        <version>4.3664.v9284a_2f2f93a_</version>
+        <version>4.3708.vd0e5350ca_4b_8</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -221,22 +221,22 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>coverage-model-api</artifactId>
-        <version>0.88.0-17.v8a_fa_c27e804c</version>
+        <version>0.92.0-26.v0592022f878c</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>custom-folder-icon</artifactId>
-        <version>2.969.v365a_90fb_5d3b_</version>
+        <version>2.997.veb_c87c85dc28</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>customizable-header</artifactId>
-        <version>330.v8a_8d87511ea_1</version>
+        <version>375.vf605ee420c9f</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>dark-theme</artifactId>
-        <version>720.vb_5f22549e48a_</version>
+        <version>722.v9246cf8e6c3b_</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -262,12 +262,12 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>design-library</artifactId>
-        <version>506.ve98dddf00535</version>
+        <version>527.vf035523fec32</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>echarts-api</artifactId>
-        <version>6.1.0-1321.v86c4c5114494</version>
+        <version>6.1.0-1406.v40228d4a_1248</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -338,7 +338,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>git-forensics</artifactId>
-        <version>4.2557.v2c7f200dfc72</version>
+        <version>4.2663.v0b_866cb_91d70</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -348,7 +348,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>github-checks</artifactId>
-        <version>720.v0db_ec94b_9e9a_</version>
+        <version>722.v7a_d15b_1d0db_f</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -358,7 +358,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>gitlab-branch-source</artifactId>
-        <version>751.v1c8069c57e13</version>
+        <version>762.v04d4f33b_b_e69</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -388,7 +388,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>jackson3-api</artifactId>
-        <version>3.3.0-106.v7fce5d2b_e547</version>
+        <version>3.3.1-111.v6000059532de</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -444,7 +444,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>joda-time-api</artifactId>
-        <version>2.15.1-211.ve499f52b_da_33</version>
+        <version>2.15.2-217.veb_c26565f52f</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -454,7 +454,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>json-api</artifactId>
-        <version>20260814-226.v20f9685d642c</version>
+        <version>20261213-235.v45ea_a_9ef118b_</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -495,7 +495,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>micrometer-core-api</artifactId>
-        <version>1.18.0-28.v5a_8c70e0fb_03</version>
+        <version>1.18.1-32.vd95e4706c185</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -510,7 +510,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>nimbus-jose-jwt-api</artifactId>
-        <version>10.11-15.v24b_c5b_fddeb_d</version>
+        <version>10.11.1-19.v408a_c5066329</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -551,7 +551,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>pipeline-graph-view</artifactId>
-        <version>1164.vceb_2f7c29b_83</version>
+        <version>1176.v7f04b_3a_11877</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -577,7 +577,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>prism-api</artifactId>
-        <version>1.30.0-830.v51e96b_cd8df4</version>
+        <version>1.30.0-891.vf3c5ddb_d48f5</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -602,12 +602,12 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>theme-manager</artifactId>
-        <version>369.v7cc1d6d0b_601</version>
+        <version>371.v8495c7d6a_944</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>warnings-ng</artifactId>
-        <version>13.10509.v9c4b_7cb_7cf88</version>
+        <version>13.10629.va_5e1cb_326922</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -777,12 +777,12 @@
       <dependency>
         <groupId>org.6wind.jenkins</groupId>
         <artifactId>lockable-resources</artifactId>
-        <version>1623.v4d06b_fa_81c77</version>
+        <version>1648.v4da_f59b_9b_996</version>
       </dependency>
       <dependency>
         <groupId>org.csanchez.jenkins.plugins</groupId>
         <artifactId>kubernetes</artifactId>
-        <version>4560.vc25b_83890c34</version>
+        <version>4568.v451eb_61b_83ea_</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.modules</groupId>
@@ -807,7 +807,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>ansicolor</artifactId>
-        <version>551.v9192ce2a_1534</version>
+        <version>562.v03df559b_e475</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -842,22 +842,22 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>azure-credentials</artifactId>
-        <version>444.v97d1a_0335484</version>
+        <version>449.v6662038f1091</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>azure-keyvault</artifactId>
-        <version>387.v60c4ce7a_54e8</version>
+        <version>388.va_3ff9f07d417</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>azure-vm-agents</artifactId>
-        <version>1127.vb_904a_b_d30a_12</version>
+        <version>1170.v822ee14e9a_1e</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>badge</artifactId>
-        <version>3.621.vfc40d38538e9</version>
+        <version>3.625.va_619c2435896</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -883,7 +883,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>build-monitor-plugin</artifactId>
-        <version>1176.vfd8241782a_0a_</version>
+        <version>1196.vfe4e56eeb_a_76</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -918,7 +918,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>claim</artifactId>
-        <version>634.v08a_854950898</version>
+        <version>651.v42eb_ea_2c06ef</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -949,7 +949,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>cloudbees-jenkins-advisor</artifactId>
-        <version>412.v9d1e9d6a_f428</version>
+        <version>423.vc508eb_056f34</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -974,7 +974,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>credentials</artifactId>
-        <version>1525.va_cb_e1fa_4cc2a_</version>
+        <version>1529.v0a_e9c32e06fe</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1019,7 +1019,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>description-setter</artifactId>
-        <version>264.v1957f215dcd5</version>
+        <version>295.v2078e8b_b_9fde</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1039,7 +1039,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>docker-workflow</artifactId>
-        <version>653.v2f2c08eff0ec</version>
+        <version>711.v9a_769b_0e1007</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1049,12 +1049,12 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>durable-task</artifactId>
-        <version>691.v5cfa_3c3da_a_03</version>
+        <version>693.v48cb_3a_dd448a_</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>ec2</artifactId>
-        <version>2068.vd80935072db_b_</version>
+        <version>2071.v09e1d178b_f3d</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1069,7 +1069,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>embeddable-build-status</artifactId>
-        <version>666.vcb_0de9eb_43d8</version>
+        <version>674.v0a_e3a_5f41757</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1151,7 +1151,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>gitlab-logo</artifactId>
-        <version>271.v6a_8da_4298960</version>
+        <version>278.v5b_02f936ecb_a_</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1161,7 +1161,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>gitlab-plugin</artifactId>
-        <version>1.2175.vf5310a_6ec862</version>
+        <version>1.2188.vdf0c8797a_173</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1206,7 +1206,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>http_request</artifactId>
-        <version>1.659.v1b_9d9e942a_e6</version>
+        <version>1.709.vefa_1b_db_d81a_e</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1231,7 +1231,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>job-dsl</artifactId>
-        <version>3759.v91c1108cc4dd</version>
+        <version>3775.vcb_e6f48888f3</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1251,7 +1251,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>jsch</artifactId>
-        <version>2.28.3-111.v10294d67b_f72</version>
+        <version>2.28.9-115.v900409b_63eb_8</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1307,7 +1307,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>matrix-auth</artifactId>
-        <version>3.3</version>
+        <version>3.3.1</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1332,7 +1332,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>msbuild</artifactId>
-        <version>1.47</version>
+        <version>1.48</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1342,7 +1342,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>next-executions</artifactId>
-        <version>517.vc2c2ca_1b_c808</version>
+        <version>558.va_93efe421682</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1372,7 +1372,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>oic-auth</artifactId>
-        <version>4.737.vb_3d1a_0e7cf0b_</version>
+        <version>4.741.ve990de97ea_5b_</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1452,7 +1452,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>pipeline-utility-steps</artifactId>
-        <version>3.810.va_7672d206740</version>
+        <version>3.816.va_79220a_c9111</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1487,12 +1487,12 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>role-strategy</artifactId>
-        <version>942.v6fa_e874407e6</version>
+        <version>950.vd82b_802f9df0</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>run-condition</artifactId>
-        <version>276.v97298f3a_cd51</version>
+        <version>310.vfdc67f893ec3</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1502,7 +1502,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>saferestart</artifactId>
-        <version>131.v257b_a_e7d1116</version>
+        <version>132.v1f58f8585b_72</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1548,7 +1548,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>slack</artifactId>
-        <version>858.v07590e07ffa_e</version>
+        <version>862.v5d6f391091f6</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1610,12 +1610,12 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>throttle-concurrents</artifactId>
-        <version>625.vc8b_e469e9a_b_c</version>
+        <version>635.va_a_9b_3ea_69412</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>timestamper</artifactId>
-        <version>1.32</version>
+        <version>1042.v7996c05c9c96</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1640,7 +1640,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>variant</artifactId>
-        <version>70.va_d9f17f859e0</version>
+        <version>88.ve669a_7ecb_e39</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
@@ -1816,7 +1816,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins.workflow</groupId>
         <artifactId>workflow-basic-steps</artifactId>
-        <version>1129.v60e3c7e6654d</version>
+        <version>1135.va_71e373564a_3</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins.workflow</groupId>
@@ -1927,12 +1927,12 @@
       <dependency>
         <groupId>org.jvnet.hudson.plugins</groupId>
         <artifactId>favorite</artifactId>
-        <version>2.281.vb_6ff730d4fb_3</version>
+        <version>2.299.v68e4075cf9e9</version>
       </dependency>
       <dependency>
         <groupId>org.jvnet.hudson.plugins</groupId>
         <artifactId>groovy-postbuild</artifactId>
-        <version>335.vf10eb_c1b_5e14</version>
+        <version>337.vf73757b_8c925</version>
       </dependency>
       <dependency>
         <groupId>org.jvnet.hudson.plugins</groupId>

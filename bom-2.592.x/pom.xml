@@ -8,7 +8,10 @@
   </parent>
   <artifactId>bom-2.592.x</artifactId>
   <packaging>pom</packaging>
-  <properties />
+  <properties>
+    <workflow-cps-plugin.version>4408.vea_33348fc2a_f</workflow-cps-plugin.version>
+    <workflow-job-plugin.version>1624.ve973eb_34e031</workflow-job-plugin.version>
+  </properties>
   <dependencyManagement>
     <dependencies>
       <dependency>
@@ -22,6 +25,33 @@
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>design-library</artifactId>
         <version>497.v273d9d8c28fe</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jenkins-ci.plugins.workflow</groupId>
+        <artifactId>workflow-cps</artifactId>
+        <version>${workflow-cps-plugin.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jenkins-ci.plugins.workflow</groupId>
+        <artifactId>workflow-cps</artifactId>
+        <version>${workflow-cps-plugin.version}</version>
+        <classifier>tests</classifier>
+      </dependency>
+      <dependency>
+        <groupId>org.jenkins-ci.plugins.workflow</groupId>
+        <artifactId>workflow-job</artifactId>
+        <version>${workflow-job-plugin.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jenkins-ci.plugins.workflow</groupId>
+        <artifactId>workflow-job</artifactId>
+        <version>${workflow-job-plugin.version}</version>
+        <classifier>tests</classifier>
+      </dependency>
+      <dependency>
+        <groupId>com.sonyericsson.jenkins.plugins.bfa</groupId>
+        <artifactId>build-failure-analyzer</artifactId>
+        <version>3.908.vb_edfd8e723a_4</version>
       </dependency>
     </dependencies>
   </dependencyManagement>

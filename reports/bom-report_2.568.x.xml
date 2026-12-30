@@ -12,6 +12,7 @@
     <testcase split="split-01:2.568.x" name="multibranch-build-strategy-extension-plugin" classname="pct-report.multibranch-build-strategy-extension-plugin" time="84.549" readyin="211.758" attempt="1"/>
     <testcase split="split-01:2.568.x" name="saferestart-plugin" classname="pct-report.saferestart-plugin" time="35.198" readyin="211.758" attempt="1"/>
     <testcase split="split-01:2.568.x" name="workflow-step-api-plugin" classname="pct-report.workflow-step-api-plugin" time="50.528" readyin="211.758" attempt="1"/>
+    <testcase split="split-02:2.568.x" name="lockable-resources-plugin" classname="pct-report.lockable-resources-plugin" time="1196.689" readyin="246.221" attempt="1"/>
     <testcase split="split-02:2.568.x" name="cloudbees-folder-plugin" classname="pct-report.cloudbees-folder-plugin" time="172.544" readyin="95.207" attempt="1"/>
     <testcase split="split-02:2.568.x" name="cloudbees-jenkins-advisor-plugin" classname="pct-report.cloudbees-jenkins-advisor-plugin" time="76.333" readyin="95.207" attempt="1"/>
     <testcase split="split-02:2.568.x" name="data-tables-api-plugin" classname="pct-report.data-tables-api-plugin" time="76.161" readyin="95.207" attempt="1"/>
@@ -21,7 +22,6 @@
     <testcase split="split-02:2.568.x" name="h2-api-plugin" classname="pct-report.h2-api-plugin" time="74.535" readyin="95.207" attempt="1"/>
     <testcase split="split-02:2.568.x" name="jakarta-mail-api-plugin" classname="pct-report.jakarta-mail-api-plugin" time="62.232" readyin="246.221" attempt="1"/>
     <testcase split="split-02:2.568.x" name="job-restrictions-plugin" classname="pct-report.job-restrictions-plugin" time="83.716" readyin="95.207" attempt="1"/>
-    <testcase split="split-02:2.568.x" name="lockable-resources-plugin" classname="pct-report.lockable-resources-plugin" time="1196.689" readyin="246.221" attempt="1"/>
     <testcase split="split-02:2.568.x" name="resource-disposer-plugin" classname="pct-report.resource-disposer-plugin" time="124.673" readyin="95.207" attempt="1"/>
     <testcase split="split-02:2.568.x" name="urltrigger-plugin" classname="pct-report.urltrigger-plugin" time="54.613" readyin="246.221" attempt="1"/>
     <testcase split="split-02:2.568.x" name="xtrigger-api-plugin" classname="pct-report.xtrigger-api-plugin" time="113.839" readyin="246.221" attempt="1"/>
