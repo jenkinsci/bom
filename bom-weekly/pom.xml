@@ -1317,7 +1317,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>mercurial</artifactId>
-        <version>1337.vea_68390dca_5b_</version>
+        <version>1338.v4a_6b_28db_1783</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
