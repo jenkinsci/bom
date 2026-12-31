@@ -20,7 +20,7 @@
     <declarative-pipeline-migration-assistant-plugin.version>1.6.8</declarative-pipeline-migration-assistant-plugin.version>
     <forensics-api.version>4.2022.v6f0e417fe193</forensics-api.version>
     <github-api-plugin.version>1.330-492.v3941a_032db_2a_</github-api-plugin.version>
-    <git-plugin.version>5.11.1</git-plugin.version>
+    <git-plugin.version>5.12.0</git-plugin.version>
     <junit-plugin.version>1485.v33973a_03b_b_36</junit-plugin.version>
     <matrix-project-plugin.version>870.v9db_fcfc2f45b_</matrix-project-plugin.version>
     <mcp-server.version>0.245.v64e23a_245de3</mcp-server.version>
