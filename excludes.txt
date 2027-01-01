@@ -45,3 +45,9 @@ org.jenkinsci.plugins.matrixauth.Security2180Test.testEscapeHatch
 
 # TODO https://github.com/jenkinsci/nodejs-plugin/pull/338
 jenkins.plugins.nodejs.tools.NodeJSInstallationTest#test_persist_of_nodejs_installation
+
+# TODO https://github.com/jenkinsci/resource-disposer-plugin/pull/171
+org.jenkinsci.plugins.resourcedisposer.AsyncResourceDisposerTest#neverDispose
+org.jenkinsci.plugins.resourcedisposer.AsyncResourceDisposerTest#security997
+org.jenkinsci.plugins.resourcedisposer.AsyncResourceDisposerTest#showProblems
+org.jenkinsci.plugins.resourcedisposer.PersistenceTest#recoverWhenDisposableCanNotBeDeserialized
