@@ -20,7 +20,7 @@
     <declarative-pipeline-migration-assistant-plugin.version>1.6.8</declarative-pipeline-migration-assistant-plugin.version>
     <forensics-api.version>4.2022.v6f0e417fe193</forensics-api.version>
     <github-api-plugin.version>1.330-492.v3941a_032db_2a_</github-api-plugin.version>
-    <git-plugin.version>5.11.1</git-plugin.version>
+    <git-plugin.version>5.12.0</git-plugin.version>
     <junit-plugin.version>1485.v33973a_03b_b_36</junit-plugin.version>
     <matrix-project-plugin.version>870.v9db_fcfc2f45b_</matrix-project-plugin.version>
     <mcp-server.version>0.245.v64e23a_245de3</mcp-server.version>
@@ -29,7 +29,7 @@
     <pipeline-maven-plugin.version>1835.v2433f03c9e20</pipeline-maven-plugin.version>
     <pipeline-model-definition-plugin.version>2.2296.vdf475b_647b_d8</pipeline-model-definition-plugin.version>
     <pipeline-stage-view-plugin.version>2.41</pipeline-stage-view-plugin.version>
-    <plugin-util-api.version>7.1467.vf007d014d2d2</plugin-util-api.version>
+    <plugin-util-api.version>7.1472.v8a_c550f659dc</plugin-util-api.version>
     <scm-api-plugin.version>732.v830c71a_cfed3</scm-api-plugin.version>
     <ssh-slaves-plugin.version>3.1097.v868116049892</ssh-slaves-plugin.version>
     <subversion-plugin.version>1351.v86fb_1d6b_e10e</subversion-plugin.version>
@@ -211,7 +211,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>coverage</artifactId>
-        <version>4.3708.vd0e5350ca_4b_8</version>
+        <version>4.3735.va_c1b_f05b_ec4c</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -267,7 +267,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>echarts-api</artifactId>
-        <version>6.1.0-1406.v40228d4a_1248</version>
+        <version>6.1.0-1479.v62028b_9b_753a_</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -551,7 +551,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>pipeline-graph-view</artifactId>
-        <version>1191.vd6a_0c5730016</version>
+        <version>1195.ve087e0ea_7838</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -607,7 +607,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>warnings-ng</artifactId>
-        <version>13.10629.va_5e1cb_326922</version>
+        <version>13.10641.vc0c4c73a_2b_a_2</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
@@ -777,7 +777,7 @@
       <dependency>
         <groupId>org.6wind.jenkins</groupId>
         <artifactId>lockable-resources</artifactId>
-        <version>1648.v4da_f59b_9b_996</version>
+        <version>1652.v57dea_b_a_a_94a_1</version>
       </dependency>
       <dependency>
         <groupId>org.csanchez.jenkins.plugins</groupId>
