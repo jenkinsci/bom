@@ -1548,7 +1548,7 @@
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
         <artifactId>slack</artifactId>
-        <version>862.v5d6f391091f6</version>
+        <version>866.v29a_4c9c5e281</version>
       </dependency>
       <dependency>
         <groupId>org.jenkins-ci.plugins</groupId>
