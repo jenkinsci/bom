@@ -403,7 +403,7 @@
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
         <artifactId>jakarta-xml-bind-api</artifactId>
-        <version>4.0.9-19.v2b_a_5b_44d9a_1c</version>
+        <version>4.0.10-25.v1543a_f1023f1</version>
       </dependency>
       <dependency>
         <groupId>io.jenkins.plugins</groupId>
